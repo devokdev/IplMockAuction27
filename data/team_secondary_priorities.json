@@ -1,0 +1,1422 @@
+{
+  "LSG": {
+    "Gerald Coetzee": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 5.5,
+      "max_price_cr": 8.5,
+      "tactical_fit": "Express hit-the-deck contingency if Baker/Nortje missed"
+    },
+    "Spencer Johnson": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.5,
+      "max_price_cr": 7.5,
+      "tactical_fit": "Left-arm express pace alternative"
+    },
+    "Will O'Rourke": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.5,
+      "max_price_cr": 7.5,
+      "tactical_fit": "Tall bounce-generating NZ quick for Ekana"
+    },
+    "Fazalhaq Farooqi": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.5,
+      "max_price_cr": 6.0,
+      "tactical_fit": "Left-arm powerplay swing & death yorkers"
+    },
+    "Adam Milne": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.0,
+      "max_price_cr": 5.5,
+      "tactical_fit": "145+ kph experienced T20 pacer"
+    },
+    "Wiaan Mulder": {
+      "priority": "S2",
+      "category": "Overseas Pace AR",
+      "min_price_cr": 3.0,
+      "max_price_cr": 5.5,
+      "tactical_fit": "Backup seam all-rounder if Stokes missed"
+    },
+    "Matthew Forde": {
+      "priority": "S2",
+      "category": "Overseas Pace AR",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Powerplay seam + lower-order hitting"
+    },
+    "Andries Gous": {
+      "priority": "S2",
+      "category": "Overseas WK-Batter",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.5,
+      "tactical_fit": "Explosive USA keeper-opener backup"
+    },
+    "Kusal Mendis": {
+      "priority": "S2",
+      "category": "Overseas WK-Batter",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Aggressive top-order WK contingency"
+    },
+    "Tushar Deshpande": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 3.5,
+      "max_price_cr": 6.0,
+      "tactical_fit": "Wicket-taking Indian seamer backup"
+    },
+    "Umesh Yadav": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Experienced Indian powerplay pacer"
+    },
+    "Ishant Sharma": {
+      "priority": "S3",
+      "category": "Indian Pace",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.5,
+      "tactical_fit": "Veteran Indian seam cover"
+    },
+    "Rahul Tripathi": {
+      "priority": "S3",
+      "category": "Indian Middle-Order",
+      "min_price_cr": 2.5,
+      "max_price_cr": 4.5,
+      "tactical_fit": "High-intent Indian top-3/middle batter"
+    },
+    "Nehal Wadhera": {
+      "priority": "S3",
+      "category": "Indian Middle-Order",
+      "min_price_cr": 3.0,
+      "max_price_cr": 5.5,
+      "tactical_fit": "Young LHB middle-order finisher"
+    },
+    "Paul Walter": {
+      "priority": "S3",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Tall left-arm seam + lower-order LHB"
+    },
+    "Jordan Thompson": {
+      "priority": "S3",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Death-overs seam + lower-order hitting"
+    },
+    "Ravi Singh": {
+      "priority": "S4",
+      "category": "Uncapped WK",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Backup domestic keeper"
+    },
+    "Raj Limbani": {
+      "priority": "S4",
+      "category": "Uncapped Pace",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Young Indian swing bowler"
+    },
+    "Vignesh Puthur": {
+      "priority": "S4",
+      "category": "Uncapped Spinner",
+      "min_price_cr": 0.6,
+      "max_price_cr": 1.5,
+      "tactical_fit": "Left-arm wrist-spin prospect"
+    },
+    "Naman Tiwari": {
+      "priority": "S4",
+      "category": "Uncapped Pace",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.8,
+      "tactical_fit": "Left-arm U19 Indian pace depth"
+    }
+  },
+  "KKR": {
+    "Gerald Coetzee": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 5.5,
+      "max_price_cr": 8.5,
+      "tactical_fit": "Express OS pace contingency if Pathirana/Nortje missed"
+    },
+    "Will O'Rourke": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.5,
+      "max_price_cr": 7.5,
+      "tactical_fit": "High-bounce OS seamer for Eden Gardens"
+    },
+    "Spencer Johnson": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.5,
+      "max_price_cr": 7.5,
+      "tactical_fit": "Left-arm express pace alternative"
+    },
+    "Fazalhaq Farooqi": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.5,
+      "max_price_cr": 6.0,
+      "tactical_fit": "Left-arm swing + death option"
+    },
+    "Tom Curran": {
+      "priority": "S1",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 2.5,
+      "max_price_cr": 4.5,
+      "tactical_fit": "Death-overs seam all-rounder contingency"
+    },
+    "Matthew Forde": {
+      "priority": "S2",
+      "category": "Overseas Pace AR",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Value OS seam all-rounder"
+    },
+    "Adam Milne": {
+      "priority": "S2",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.0,
+      "max_price_cr": 5.0,
+      "tactical_fit": "Express pace backup"
+    },
+    "Billy Stanlake": {
+      "priority": "S2",
+      "category": "Overseas Pace",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Tall bounce-generating OS quick"
+    },
+    "Mohammed Azharuddeen": {
+      "priority": "S2",
+      "category": "Indian WK-Batter",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Domestic WK contingency if Porel missed"
+    },
+    "Andries Gous": {
+      "priority": "S2",
+      "category": "Overseas WK-Batter",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.5,
+      "tactical_fit": "Explosive OS keeper-opener"
+    },
+    "Tushar Deshpande": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 3.5,
+      "max_price_cr": 6.0,
+      "tactical_fit": "Indian pace depth"
+    },
+    "Umesh Yadav": {
+      "priority": "S3",
+      "category": "Indian Pace",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Former KKR powerplay pacer"
+    },
+    "Rahul Tripathi": {
+      "priority": "S3",
+      "category": "Indian Middle-Order",
+      "min_price_cr": 2.5,
+      "max_price_cr": 4.5,
+      "tactical_fit": "Former KKR aggressive top-3 batter"
+    },
+    "Shahrukh Khan": {
+      "priority": "S3",
+      "category": "Indian Finisher",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Lower-order Indian power-hitter"
+    },
+    "Jordan Thompson": {
+      "priority": "S3",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Uncapped OS seam all-rounder"
+    },
+    "Gideon Peters": {
+      "priority": "S3",
+      "category": "Overseas Pace",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.8,
+      "tactical_fit": "Uncapped SA express quick"
+    },
+    "SDNV Prasad": {
+      "priority": "S4",
+      "category": "Uncapped WK",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Budget domestic WK reserve"
+    },
+    "Mohammed Izhar": {
+      "priority": "S4",
+      "category": "Uncapped Pace",
+      "min_price_cr": 0.6,
+      "max_price_cr": 1.4,
+      "tactical_fit": "Domestic seam backup"
+    },
+    "Aaryavir Sehwag": {
+      "priority": "S4",
+      "category": "Uncapped Batter",
+      "min_price_cr": 0.6,
+      "max_price_cr": 1.5,
+      "tactical_fit": "High-upside young opener"
+    },
+    "Abhilash Shetty": {
+      "priority": "S4",
+      "category": "Uncapped Pace",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Left-arm domestic seam reserve"
+    }
+  },
+  "SRH": {
+    "Gerald Coetzee": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 5.5,
+      "max_price_cr": 8.5,
+      "tactical_fit": "Express pace contingency if Nortje/Pathirana missed"
+    },
+    "Spencer Johnson": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.5,
+      "max_price_cr": 7.5,
+      "tactical_fit": "Left-arm pace partner for Cummins"
+    },
+    "Fazalhaq Farooqi": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.5,
+      "max_price_cr": 6.0,
+      "tactical_fit": "Former SRH left-arm powerplay/death bowler"
+    },
+    "Will O'Rourke": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.5,
+      "max_price_cr": 7.5,
+      "tactical_fit": "High-release NZ quick"
+    },
+    "Bevon Jacobs": {
+      "priority": "S1",
+      "category": "Overseas Opener",
+      "min_price_cr": 2.5,
+      "max_price_cr": 5.0,
+      "tactical_fit": "Explosive NZ power-hitter contingency"
+    },
+    "Adam Milne": {
+      "priority": "S2",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.0,
+      "max_price_cr": 5.0,
+      "tactical_fit": "Experienced 145+ kph backup"
+    },
+    "Andries Gous": {
+      "priority": "S2",
+      "category": "Overseas WK-Opener",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.5,
+      "tactical_fit": "Aggressive powerplay keeper-opener"
+    },
+    "Michael Bracewell": {
+      "priority": "S2",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 2.5,
+      "max_price_cr": 5.0,
+      "tactical_fit": "Off-spin + lower-order hitting"
+    },
+    "Mayank Markande": {
+      "priority": "S2",
+      "category": "Indian Spin",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Former SRH Indian leg-spinner"
+    },
+    "Akash Deep": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 3.5,
+      "max_price_cr": 6.0,
+      "tactical_fit": "Capped Indian seam backup"
+    },
+    "Jaydev Unadkat": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Former SRH left-arm pacer"
+    },
+    "Rahul Tripathi": {
+      "priority": "S3",
+      "category": "Indian Middle-Order",
+      "min_price_cr": 2.5,
+      "max_price_cr": 4.5,
+      "tactical_fit": "Former SRH intent-heavy No. 3"
+    },
+    "Nehal Wadhera": {
+      "priority": "S3",
+      "category": "Indian Middle-Order",
+      "min_price_cr": 3.0,
+      "max_price_cr": 5.0,
+      "tactical_fit": "Young LHB middle-order hitter"
+    },
+    "Arab Gul": {
+      "priority": "S3",
+      "category": "Overseas Spin",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Mystery spin depth option"
+    },
+    "Tom Balkin": {
+      "priority": "S3",
+      "category": "Overseas Pace",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.8,
+      "tactical_fit": "Uncapped Australian quick"
+    },
+    "Umesh Yadav": {
+      "priority": "S3",
+      "category": "Indian Pace",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Experienced Indian seam cover"
+    },
+    "Vignesh Puthur": {
+      "priority": "S4",
+      "category": "Uncapped Spinner",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.6,
+      "tactical_fit": "Left-arm wrist-spin prospect"
+    },
+    "Kumar Kartikeya": {
+      "priority": "S4",
+      "category": "Uncapped Spinner",
+      "min_price_cr": 0.6,
+      "max_price_cr": 1.4,
+      "tactical_fit": "Domestic left-arm wrist-spin backup"
+    },
+    "Raj Limbani": {
+      "priority": "S4",
+      "category": "Uncapped Pace",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Young Indian swing bowler"
+    },
+    "Gurdeep Singh Sodhi": {
+      "priority": "S4",
+      "category": "Uncapped Spinner",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Budget domestic spin reserve"
+    }
+  },
+  "DC": {
+    "Gerald Coetzee": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 5.5,
+      "max_price_cr": 8.5,
+      "tactical_fit": "Express SA quick contingency if Nortje missed"
+    },
+    "Spencer Johnson": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.5,
+      "max_price_cr": 7.5,
+      "tactical_fit": "Left-arm express OS pace"
+    },
+    "Will O'Rourke": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.5,
+      "max_price_cr": 7.5,
+      "tactical_fit": "Bounce-generating OS seamer"
+    },
+    "Fazalhaq Farooqi": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.5,
+      "max_price_cr": 6.0,
+      "tactical_fit": "Left-arm powerplay/death specialist"
+    },
+    "Bevon Jacobs": {
+      "priority": "S1",
+      "category": "Overseas Batter",
+      "min_price_cr": 2.5,
+      "max_price_cr": 5.0,
+      "tactical_fit": "Explosive NZ batter for Kotla"
+    },
+    "Adam Milne": {
+      "priority": "S2",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.0,
+      "max_price_cr": 5.0,
+      "tactical_fit": "Experienced express pace backup"
+    },
+    "Matthew Forde": {
+      "priority": "S2",
+      "category": "Overseas Pace AR",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Seam-bowling lower-order hitter"
+    },
+    "Andries Gous": {
+      "priority": "S2",
+      "category": "Overseas WK-Batter",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.5,
+      "tactical_fit": "Aggressive OS opener-keeper"
+    },
+    "Dan Lawrence": {
+      "priority": "S2",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Middle-order bat + off-spin"
+    },
+    "Ishant Sharma": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.5,
+      "tactical_fit": "Former DC Delhi veteran pacer"
+    },
+    "Akash Deep": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 3.5,
+      "max_price_cr": 6.0,
+      "tactical_fit": "Capped Indian seam depth"
+    },
+    "Tushar Deshpande": {
+      "priority": "S3",
+      "category": "Indian Pace",
+      "min_price_cr": 3.5,
+      "max_price_cr": 5.5,
+      "tactical_fit": "Indian wicket-taking seamer"
+    },
+    "Nitish Rana": {
+      "priority": "S3",
+      "category": "Indian Middle-Order",
+      "min_price_cr": 2.5,
+      "max_price_cr": 4.5,
+      "tactical_fit": "Delhi local LHB middle-order batter"
+    },
+    "Paul Walter": {
+      "priority": "S3",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Tall left-arm seam + LHB depth"
+    },
+    "Billy Stanlake": {
+      "priority": "S3",
+      "category": "Overseas Pace",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Tall express OS backup"
+    },
+    "Matthew de Villiers": {
+      "priority": "S3",
+      "category": "Overseas Batter",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.8,
+      "tactical_fit": "Uncapped SA batting prospect"
+    },
+    "Himmat Singh": {
+      "priority": "S4",
+      "category": "Uncapped Batter",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Delhi local middle-order batter"
+    },
+    "Manvanth Kumar": {
+      "priority": "S4",
+      "category": "Uncapped All-Rounder",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Domestic seam all-rounder"
+    },
+    "Satvik Deswal": {
+      "priority": "S4",
+      "category": "Uncapped Spinner",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Domestic spin backup"
+    },
+    "Yash Dalal": {
+      "priority": "S4",
+      "category": "Uncapped WK",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Budget domestic WK reserve"
+    }
+  },
+  "MI": {
+    "Gerald Coetzee": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 5.0,
+      "max_price_cr": 8.0,
+      "tactical_fit": "Former MI express quick; Wankhede fit"
+    },
+    "Will O'Rourke": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.5,
+      "max_price_cr": 7.0,
+      "tactical_fit": "Tall NZ quick to partner Bumrah & Arshdeep"
+    },
+    "Spencer Johnson": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.5,
+      "max_price_cr": 7.0,
+      "tactical_fit": "Left-arm express pace backup"
+    },
+    "Adam Milne": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.0,
+      "max_price_cr": 5.0,
+      "tactical_fit": "Former MI 145+ kph quick"
+    },
+    "Fazalhaq Farooqi": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.5,
+      "max_price_cr": 6.0,
+      "tactical_fit": "Left-arm swing + death backup"
+    },
+    "Wiaan Mulder": {
+      "priority": "S2",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 3.0,
+      "max_price_cr": 5.5,
+      "tactical_fit": "Seam all-rounder depth"
+    },
+    "Matthew Forde": {
+      "priority": "S2",
+      "category": "Overseas Pace AR",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Powerplay seam + lower-order hitting"
+    },
+    "Maheesh Theekshana": {
+      "priority": "S2",
+      "category": "Overseas Spin",
+      "min_price_cr": 2.5,
+      "max_price_cr": 4.5,
+      "tactical_fit": "Defensive spin option if Hasaranga missed"
+    },
+    "Umesh Yadav": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Experienced Indian powerplay pacer"
+    },
+    "Jaydev Unadkat": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Former MI left-arm seamer"
+    },
+    "Mahipal Lomror": {
+      "priority": "S2",
+      "category": "Indian Middle-Order",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "LHB spin-hitter backup"
+    },
+    "Abhinav Manohar": {
+      "priority": "S3",
+      "category": "Indian Finisher",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Lower-order Indian power-hitter"
+    },
+    "Jordan Thompson": {
+      "priority": "S3",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Uncapped OS seam all-rounder"
+    },
+    "JJ Basson": {
+      "priority": "S3",
+      "category": "Overseas Pace",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.8,
+      "tactical_fit": "Uncapped SA pace prospect"
+    },
+    "Satyanarayana Raju": {
+      "priority": "S3",
+      "category": "Uncapped Pace",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "SMAT 2026-27 record wicket-taker"
+    },
+    "Vikalp Tiwari": {
+      "priority": "S3",
+      "category": "Uncapped All-Rounder",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "191 SR SMAT LHB/SLA prospect"
+    },
+    "Vignesh Puthur": {
+      "priority": "S4",
+      "category": "Uncapped Spinner",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.6,
+      "tactical_fit": "Former MI scouted left-arm wrist-spinner"
+    },
+    "Onkar Tarmale": {
+      "priority": "S4",
+      "category": "Uncapped Pace",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Local Maharashtra seam depth"
+    },
+    "Sahil Parakh": {
+      "priority": "S4",
+      "category": "Uncapped Batter",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.0,
+      "tactical_fit": "Local Maharashtra young batter"
+    },
+    "Amit Kumar": {
+      "priority": "S4",
+      "category": "Uncapped Spinner",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Budget domestic spin reserve"
+    }
+  },
+  "CSK": {
+    "Fazalhaq Farooqi": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.5,
+      "max_price_cr": 6.0,
+      "tactical_fit": "Left-arm powerplay swing if Boult missed"
+    },
+    "Spencer Johnson": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.5,
+      "max_price_cr": 7.0,
+      "tactical_fit": "Left-arm express pace alternative"
+    },
+    "Gerald Coetzee": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 5.0,
+      "max_price_cr": 8.0,
+      "tactical_fit": "Hit-the-deck OS pace contingency"
+    },
+    "Will O'Rourke": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.5,
+      "max_price_cr": 7.0,
+      "tactical_fit": "Tall NZ seamer for middle overs"
+    },
+    "Adam Milne": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.0,
+      "max_price_cr": 5.0,
+      "tactical_fit": "Former CSK express pacer"
+    },
+    "Matthew Forde": {
+      "priority": "S2",
+      "category": "Overseas Pace AR",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Seam all-rounder + lower-order power"
+    },
+    "Michael Bracewell": {
+      "priority": "S2",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 2.5,
+      "max_price_cr": 5.0,
+      "tactical_fit": "Off-spin + LHB finisher for Chepauk"
+    },
+    "Maheesh Theekshana": {
+      "priority": "S2",
+      "category": "Overseas Spin",
+      "min_price_cr": 2.5,
+      "max_price_cr": 4.5,
+      "tactical_fit": "Former CSK powerplay/death spinner"
+    },
+    "Umesh Yadav": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Experienced Indian powerplay swing"
+    },
+    "Ishant Sharma": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.5,
+      "tactical_fit": "Veteran Indian seam backup"
+    },
+    "Shahrukh Khan": {
+      "priority": "S2",
+      "category": "Indian Finisher",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Local Tamil Nadu lower-order hitter"
+    },
+    "Abhinav Manohar": {
+      "priority": "S3",
+      "category": "Indian Finisher",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Lower-order Indian power-hitter"
+    },
+    "Rahul Tripathi": {
+      "priority": "S3",
+      "category": "Indian Middle-Order",
+      "min_price_cr": 2.5,
+      "max_price_cr": 4.5,
+      "tactical_fit": "Former CSK aggressive batter"
+    },
+    "Deepak Hooda": {
+      "priority": "S3",
+      "category": "Indian Middle-Order",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Former CSK utility all-rounder"
+    },
+    "Paul Walter": {
+      "priority": "S3",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Left-arm seam + lower-order LHB"
+    },
+    "Gideon Peters": {
+      "priority": "S3",
+      "category": "Overseas Pace",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.8,
+      "tactical_fit": "Uncapped SA quick"
+    },
+    "Raj Limbani": {
+      "priority": "S4",
+      "category": "Uncapped Pace",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Young Indian swing bowler"
+    },
+    "Money Grewal": {
+      "priority": "S4",
+      "category": "Uncapped Pace",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Budget domestic seam cover"
+    },
+    "Bipin Saurabh": {
+      "priority": "S4",
+      "category": "Uncapped WK",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Budget domestic WK reserve"
+    },
+    "Bailapudi Yeswanth": {
+      "priority": "S4",
+      "category": "Uncapped Spinner",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Domestic spin backup"
+    }
+  },
+  "RR": {
+    "Gerald Coetzee": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 5.0,
+      "max_price_cr": 8.0,
+      "tactical_fit": "Express SA quick to back up Archer"
+    },
+    "Will O'Rourke": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.5,
+      "max_price_cr": 7.0,
+      "tactical_fit": "Tall bounce-generating NZ quick"
+    },
+    "Spencer Johnson": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.5,
+      "max_price_cr": 7.0,
+      "tactical_fit": "Left-arm express pace cover"
+    },
+    "Adam Milne": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.0,
+      "max_price_cr": 5.0,
+      "tactical_fit": "145+ kph experienced Archer cover"
+    },
+    "Fazalhaq Farooqi": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.5,
+      "max_price_cr": 6.0,
+      "tactical_fit": "Former RR left-arm powerplay bowler"
+    },
+    "Matthew Forde": {
+      "priority": "S2",
+      "category": "Overseas Pace AR",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Seam all-rounder + lower-order power"
+    },
+    "Tom Curran": {
+      "priority": "S2",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Former RR death-overs seam AR"
+    },
+    "Bevon Jacobs": {
+      "priority": "S2",
+      "category": "Overseas Batter",
+      "min_price_cr": 2.5,
+      "max_price_cr": 4.5,
+      "tactical_fit": "Explosive NZ middle-order hitter"
+    },
+    "Dan Lawrence": {
+      "priority": "S2",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Middle-order bat + off-spin"
+    },
+    "Akash Deep": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 3.5,
+      "max_price_cr": 5.5,
+      "tactical_fit": "Capped Indian seam backup"
+    },
+    "Tushar Deshpande": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 3.5,
+      "max_price_cr": 5.5,
+      "tactical_fit": "Former RR Indian pacer"
+    },
+    "Abhinav Manohar": {
+      "priority": "S3",
+      "category": "Indian Finisher",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Indian No. 6/7 power-hitter"
+    },
+    "Nitish Rana": {
+      "priority": "S3",
+      "category": "Indian Middle-Order",
+      "min_price_cr": 2.5,
+      "max_price_cr": 4.5,
+      "tactical_fit": "Former RR LHB middle-order batter"
+    },
+    "Jordan Thompson": {
+      "priority": "S3",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Uncapped OS seam all-rounder"
+    },
+    "Jakeem Pollard": {
+      "priority": "S3",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.8,
+      "tactical_fit": "Uncapped WI power-hitting all-rounder"
+    },
+    "Billy Stanlake": {
+      "priority": "S3",
+      "category": "Overseas Pace",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Tall express OS backup"
+    },
+    "Naman Tiwari": {
+      "priority": "S4",
+      "category": "Uncapped Pace",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.8,
+      "tactical_fit": "Left-arm Indian pace prospect"
+    },
+    "Raj Limbani": {
+      "priority": "S4",
+      "category": "Uncapped Pace",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Young Indian swing bowler"
+    },
+    "Uday Saharan": {
+      "priority": "S4",
+      "category": "Uncapped Batter",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.5,
+      "tactical_fit": "Rajasthan/Punjab SMAT finisher"
+    },
+    "Tejasvi Dahiya": {
+      "priority": "S4",
+      "category": "Uncapped WK",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Explosive domestic WK backup"
+    }
+  },
+  "PBKS": {
+    "Fazalhaq Farooqi": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.5,
+      "max_price_cr": 6.0,
+      "tactical_fit": "Left-arm new-ball replacement if Boult missed"
+    },
+    "Spencer Johnson": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.0,
+      "max_price_cr": 6.5,
+      "tactical_fit": "Left-arm express pace alternative"
+    },
+    "Will O'Rourke": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 4.0,
+      "max_price_cr": 6.5,
+      "tactical_fit": "Tall bounce-generating NZ quick"
+    },
+    "Adam Milne": {
+      "priority": "S1",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.0,
+      "max_price_cr": 5.0,
+      "tactical_fit": "Experienced 145+ kph quick"
+    },
+    "Matthew Forde": {
+      "priority": "S1",
+      "category": "Overseas Pace AR",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Seam all-rounder + lower-order hitting"
+    },
+    "Billy Stanlake": {
+      "priority": "S2",
+      "category": "Overseas Pace",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Tall new-ball OS seamer"
+    },
+    "Wiaan Mulder": {
+      "priority": "S2",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 3.0,
+      "max_price_cr": 5.0,
+      "tactical_fit": "Seam all-rounder contingency"
+    },
+    "Paul Walter": {
+      "priority": "S2",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Left-arm seam + lower-order LHB"
+    },
+    "Umesh Yadav": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Experienced Indian powerplay swing"
+    },
+    "Ishant Sharma": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Former PBKS veteran Indian pacer"
+    },
+    "Shahrukh Khan": {
+      "priority": "S2",
+      "category": "Indian Finisher",
+      "min_price_cr": 2.0,
+      "max_price_cr": 3.8,
+      "tactical_fit": "Former PBKS lower-order power-hitter"
+    },
+    "Abhinav Manohar": {
+      "priority": "S3",
+      "category": "Indian Finisher",
+      "min_price_cr": 1.5,
+      "max_price_cr": 2.8,
+      "tactical_fit": "Value Indian No. 6/7 finisher"
+    },
+    "Mahipal Lomror": {
+      "priority": "S3",
+      "category": "Indian Middle-Order",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "LHB spin-hitter backup"
+    },
+    "Andries Gous": {
+      "priority": "S3",
+      "category": "Overseas WK-Opener",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Explosive USA keeper-opener"
+    },
+    "Tom Balkin": {
+      "priority": "S3",
+      "category": "Overseas Pace",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.8,
+      "tactical_fit": "Uncapped Australian quick"
+    },
+    "Jordan Thompson": {
+      "priority": "S3",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.0,
+      "tactical_fit": "Death-overs seam all-rounder"
+    },
+    "Atharva Taide": {
+      "priority": "S4",
+      "category": "Uncapped Batter",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Former PBKS LHB opener"
+    },
+    "Naman Tiwari": {
+      "priority": "S4",
+      "category": "Uncapped Pace",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.6,
+      "tactical_fit": "Left-arm Indian pace prospect"
+    },
+    "Sukhdeep Singh Bajwa": {
+      "priority": "S4",
+      "category": "Uncapped All-Rounder",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Local Punjab all-rounder"
+    },
+    "Gurdeep Singh Sodhi": {
+      "priority": "S4",
+      "category": "Uncapped Spinner",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Local Punjab spin backup"
+    }
+  },
+  "RCB": {
+    "Andries Gous": {
+      "priority": "S1",
+      "category": "Overseas WK-Opener",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.5,
+      "tactical_fit": "Budget OS Salt cover + WK insurance"
+    },
+    "Kusal Mendis": {
+      "priority": "S1",
+      "category": "Overseas WK-Opener",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Aggressive OS top-order + WK cover"
+    },
+    "Bevon Jacobs": {
+      "priority": "S1",
+      "category": "Overseas Batter",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Explosive NZ power-hitter for Chinnaswamy"
+    },
+    "Dan Lawrence": {
+      "priority": "S1",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.5,
+      "tactical_fit": "Versatile top/middle-order + off-spin"
+    },
+    "Nikhil Chaudhary": {
+      "priority": "S1",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 2.5,
+      "max_price_cr": 4.5,
+      "tactical_fit": "Middle-order hitter + leg-spin"
+    },
+    "Fazalhaq Farooqi": {
+      "priority": "S2",
+      "category": "Overseas Pace",
+      "min_price_cr": 3.0,
+      "max_price_cr": 5.0,
+      "tactical_fit": "Left-arm OS pace backup if Hazlewood rested"
+    },
+    "Adam Milne": {
+      "priority": "S2",
+      "category": "Overseas Pace",
+      "min_price_cr": 2.5,
+      "max_price_cr": 4.5,
+      "tactical_fit": "Former RCB express pace backup"
+    },
+    "Matthew Forde": {
+      "priority": "S2",
+      "category": "Overseas Pace AR",
+      "min_price_cr": 2.0,
+      "max_price_cr": 3.5,
+      "tactical_fit": "Budget OS seam all-rounder"
+    },
+    "Umesh Yadav": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Former RCB Indian powerplay pacer"
+    },
+    "Ishant Sharma": {
+      "priority": "S2",
+      "category": "Indian Pace",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Veteran Indian seam cover"
+    },
+    "Karun Nair": {
+      "priority": "S2",
+      "category": "Indian Top-Order",
+      "min_price_cr": 2.0,
+      "max_price_cr": 4.0,
+      "tactical_fit": "Local Karnataka experienced batter"
+    },
+    "Abhinav Manohar": {
+      "priority": "S3",
+      "category": "Indian Finisher",
+      "min_price_cr": 1.5,
+      "max_price_cr": 2.8,
+      "tactical_fit": "Local Karnataka lower-order hitter"
+    },
+    "Deepak Hooda": {
+      "priority": "S3",
+      "category": "Indian Middle-Order",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.5,
+      "tactical_fit": "Experienced Indian utility batter"
+    },
+    "James Coles": {
+      "priority": "S3",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Budget OS middle-order + SLA"
+    },
+    "Matthew de Villiers": {
+      "priority": "S3",
+      "category": "Overseas Batter",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.8,
+      "tactical_fit": "Uncapped SA batting prospect"
+    },
+    "Satyanarayana Raju": {
+      "priority": "S3",
+      "category": "Uncapped Pace",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "SMAT breakout Indian quick"
+    },
+    "Siddharth Joon": {
+      "priority": "S4",
+      "category": "Uncapped WK",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Budget Indian WK backup"
+    },
+    "Yash Dalal": {
+      "priority": "S4",
+      "category": "Uncapped WK",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Budget domestic WK reserve"
+    },
+    "Raj Limbani": {
+      "priority": "S4",
+      "category": "Uncapped Pace",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.0,
+      "tactical_fit": "Young Indian swing bowler"
+    },
+    "Kumar Kartikeya": {
+      "priority": "S4",
+      "category": "Uncapped Spinner",
+      "min_price_cr": 0.6,
+      "max_price_cr": 1.4,
+      "tactical_fit": "Domestic left-arm wrist-spin cover"
+    }
+  },
+  "GT": {
+    "Paul Walter": {
+      "priority": "S1",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Budget OS LHB finisher + left-arm seam"
+    },
+    "Jordan Thompson": {
+      "priority": "S1",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Budget OS death seam + lower-order hitting"
+    },
+    "Jakeem Pollard": {
+      "priority": "S1",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.8,
+      "tactical_fit": "Uncapped WI power-hitting all-rounder"
+    },
+    "Matthew Forde": {
+      "priority": "S1",
+      "category": "Overseas Pace AR",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Budget OS seam all-rounder"
+    },
+    "Andries Gous": {
+      "priority": "S1",
+      "category": "Overseas WK-Batter",
+      "min_price_cr": 1.5,
+      "max_price_cr": 3.0,
+      "tactical_fit": "Value OS top/middle-order hitter + WK"
+    },
+    "Matthew de Villiers": {
+      "priority": "S2",
+      "category": "Overseas Batter",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.8,
+      "tactical_fit": "Uncapped SA middle-order prospect"
+    },
+    "Nathan Smith": {
+      "priority": "S2",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 1.5,
+      "max_price_cr": 2.8,
+      "tactical_fit": "Value NZ seam all-rounder"
+    },
+    "Tom Curran": {
+      "priority": "S2",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 2.0,
+      "max_price_cr": 3.5,
+      "tactical_fit": "Experienced OS lower-order seam AR"
+    },
+    "Khairullah Nikmal": {
+      "priority": "S2",
+      "category": "Overseas All-Rounder",
+      "min_price_cr": 0.6,
+      "max_price_cr": 1.5,
+      "tactical_fit": "Uncapped AFG all-rounder"
+    },
+    "Amshi de Silva": {
+      "priority": "S2",
+      "category": "Overseas Batter",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Budget Associate batting depth"
+    },
+    "Rahul Tripathi": {
+      "priority": "S2",
+      "category": "Indian Middle-Order",
+      "min_price_cr": 2.0,
+      "max_price_cr": 3.5,
+      "tactical_fit": "Experienced Indian intent batter"
+    },
+    "Atharva Taide": {
+      "priority": "S3",
+      "category": "Indian Top-Order",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Budget LHB Indian batting cover"
+    },
+    "Tanush Kotian": {
+      "priority": "S3",
+      "category": "Indian All-Rounder",
+      "min_price_cr": 1.0,
+      "max_price_cr": 2.2,
+      "tactical_fit": "Lower-order Indian bat + off-spin"
+    },
+    "Sahil Parakh": {
+      "priority": "S3",
+      "category": "Uncapped Batter",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.8,
+      "tactical_fit": "Emerging young Indian hitter"
+    },
+    "Khilan Patel": {
+      "priority": "S3",
+      "category": "Uncapped All-Rounder",
+      "min_price_cr": 0.6,
+      "max_price_cr": 1.4,
+      "tactical_fit": "Local Gujarat domestic all-rounder"
+    },
+    "Prashant Veer": {
+      "priority": "S3",
+      "category": "Uncapped All-Rounder",
+      "min_price_cr": 0.8,
+      "max_price_cr": 1.6,
+      "tactical_fit": "Emerging domestic finisher/AR"
+    },
+    "Krish Bhagat": {
+      "priority": "S4",
+      "category": "Uncapped All-Rounder",
+      "min_price_cr": 0.6,
+      "max_price_cr": 1.4,
+      "tactical_fit": "Budget domestic all-rounder"
+    },
+    "M Hemanth Reddy": {
+      "priority": "S4",
+      "category": "Uncapped All-Rounder",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Budget domestic lower-order AR"
+    },
+    "Mangesh Yadav": {
+      "priority": "S4",
+      "category": "Uncapped All-Rounder",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Budget domestic lower-order hitter"
+    },
+    "Pukhraj Mann": {
+      "priority": "S4",
+      "category": "Uncapped Batter",
+      "min_price_cr": 0.5,
+      "max_price_cr": 1.2,
+      "tactical_fit": "Budget Indian batting reserve"
+    }
+  }
+}

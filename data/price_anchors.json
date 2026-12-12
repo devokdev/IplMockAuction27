@@ -1,0 +1,4850 @@
+{
+  "Bevon Jacobs": {
+    "fair_price_cr": 18.78,
+    "price_range_low": 13.15,
+    "price_range_high": 26.29,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 10 high-need franchises (composite 84.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Daryl Mitchell": {
+    "fair_price_cr": 13.43,
+    "price_range_low": 9.4,
+    "price_range_high": 18.8,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 74.1/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Jake Fraser-McGurk": {
+    "fair_price_cr": 18.78,
+    "price_range_low": 13.15,
+    "price_range_high": 26.29,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 10 high-need franchises (composite 84.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Karun Nair": {
+    "fair_price_cr": 4.23,
+    "price_range_low": 2.96,
+    "price_range_high": 5.92,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 67.7/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Pathum Nissanka": {
+    "fair_price_cr": 4.92,
+    "price_range_low": 3.44,
+    "price_range_high": 6.89,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 73.2/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Shimron Hetmyer": {
+    "fair_price_cr": 16.27,
+    "price_range_low": 11.39,
+    "price_range_high": 22.78,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 10 high-need franchises (composite 78.0/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Sineth Jayawardena": {
+    "fair_price_cr": 5.49,
+    "price_range_low": 3.84,
+    "price_range_high": 7.69,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 77.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Ben Stokes": {
+    "fair_price_cr": 13.43,
+    "price_range_low": 9.4,
+    "price_range_high": 18.8,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 74.1/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Deepak Hooda": {
+    "fair_price_cr": 4.12,
+    "price_range_low": 2.88,
+    "price_range_high": 5.77,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 66.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Dian Forrester": {
+    "fair_price_cr": 4.92,
+    "price_range_low": 3.44,
+    "price_range_high": 6.89,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 73.2/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Duan Jansen": {
+    "fair_price_cr": 6.56,
+    "price_range_low": 4.59,
+    "price_range_high": 9.18,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 73.2/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Nathan Smith": {
+    "fair_price_cr": 6.56,
+    "price_range_low": 4.59,
+    "price_range_high": 9.18,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 73.2/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Rachin Ravindra": {
+    "fair_price_cr": 17.81,
+    "price_range_low": 12.47,
+    "price_range_high": 24.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 10 high-need franchises (composite 82.0/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Shamar Springer": {
+    "fair_price_cr": 4.61,
+    "price_range_low": 3.23,
+    "price_range_high": 6.45,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 70.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Wanindu Hasaranga": {
+    "fair_price_cr": 17.81,
+    "price_range_low": 12.47,
+    "price_range_high": 24.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 10 high-need franchises (composite 82.0/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Connor Esterhuizen": {
+    "fair_price_cr": 5.3,
+    "price_range_low": 3.71,
+    "price_range_high": 7.42,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 76.0/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Kusal Mendis": {
+    "fair_price_cr": 5.88,
+    "price_range_low": 4.12,
+    "price_range_high": 8.23,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 69.2/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Rahul Tripathi": {
+    "fair_price_cr": 4.23,
+    "price_range_low": 2.96,
+    "price_range_high": 5.92,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 67.7/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Shai Hope": {
+    "fair_price_cr": 13.43,
+    "price_range_low": 9.4,
+    "price_range_high": 18.8,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 74.1/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Akash Deep": {
+    "fair_price_cr": 6.28,
+    "price_range_low": 4.4,
+    "price_range_high": 8.79,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 71.6/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Anrich Nortje": {
+    "fair_price_cr": 15.71,
+    "price_range_low": 11.0,
+    "price_range_high": 21.99,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 10 high-need franchises (composite 76.5/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Avesh Khan": {
+    "fair_price_cr": 16.27,
+    "price_range_low": 11.39,
+    "price_range_high": 22.78,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 10 high-need franchises (composite 78.0/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Deepak Chahar": {
+    "fair_price_cr": 15.71,
+    "price_range_low": 11.0,
+    "price_range_high": 21.99,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 10 high-need franchises (composite 76.5/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Jaydev Unadkat": {
+    "fair_price_cr": 6.03,
+    "price_range_low": 4.22,
+    "price_range_high": 8.44,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 70.1/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Matheesha Pathirana": {
+    "fair_price_cr": 19.77,
+    "price_range_low": 13.84,
+    "price_range_high": 27.68,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 10 high-need franchises (composite 86.8/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Trent Boult": {
+    "fair_price_cr": 15.71,
+    "price_range_low": 11.0,
+    "price_range_high": 21.99,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 10 high-need franchises (composite 76.5/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Tushar Deshpande": {
+    "fair_price_cr": 6.28,
+    "price_range_low": 4.4,
+    "price_range_high": 8.79,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 71.6/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Allah Mohammad Ghazanfar": {
+    "fair_price_cr": 14.39,
+    "price_range_low": 10.07,
+    "price_range_high": 20.15,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 10 high-need franchises (composite 85.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Arab Gul": {
+    "fair_price_cr": 5.49,
+    "price_range_low": 3.84,
+    "price_range_high": 7.69,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 77.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Maheesh Theekshana": {
+    "fair_price_cr": 6.56,
+    "price_range_low": 4.59,
+    "price_range_high": 9.18,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 73.2/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Mujeeb Ur Rahman": {
+    "fair_price_cr": 16.88,
+    "price_range_low": 11.82,
+    "price_range_high": 23.63,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 10 high-need franchises (composite 79.6/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Himmat Singh": {
+    "fair_price_cr": 1.19,
+    "price_range_low": 0.83,
+    "price_range_high": 1.67,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 54.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Mahipal Lomror": {
+    "fair_price_cr": 1.76,
+    "price_range_low": 1.23,
+    "price_range_high": 2.46,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 58.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Nitish Rana": {
+    "fair_price_cr": 1.93,
+    "price_range_low": 1.35,
+    "price_range_high": 2.7,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 53.3/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Pukhraj Mann": {
+    "fair_price_cr": 1.38,
+    "price_range_low": 0.97,
+    "price_range_high": 1.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 60.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Sahil Parakh": {
+    "fair_price_cr": 1.64,
+    "price_range_low": 1.15,
+    "price_range_high": 2.3,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 66.6/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Shahrukh Khan": {
+    "fair_price_cr": 1.19,
+    "price_range_low": 0.83,
+    "price_range_high": 1.67,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 54.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Uday Saharan": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Yash Dhull": {
+    "fair_price_cr": 3.5,
+    "price_range_low": 2.45,
+    "price_range_high": 4.9,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 1.4,
+    "rationale": "Calibrated against 10 high-need franchises (composite 74.4/100). Form adjustment +1.40 Cr; capped by richest interested team's usable purse."
+  },
+  "Khilan Patel": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Krish Bhagat": {
+    "fair_price_cr": 1.64,
+    "price_range_low": 1.15,
+    "price_range_high": 2.3,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 66.6/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "M Hemanth Reddy": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Manvanth Kumar": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Nehal Wadhera": {
+    "fair_price_cr": 1.32,
+    "price_range_low": 0.92,
+    "price_range_high": 1.85,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 58.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Prashant Veer": {
+    "fair_price_cr": 1.64,
+    "price_range_low": 1.15,
+    "price_range_high": 2.3,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 66.6/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Sukhdeep Singh Bajwa": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Vikalp Tiwari": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Abishek Porel": {
+    "fair_price_cr": 2.08,
+    "price_range_low": 1.46,
+    "price_range_high": 2.91,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.8/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Bipin Saurabh": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Mohammed Azharuddeen": {
+    "fair_price_cr": 3.5,
+    "price_range_low": 2.45,
+    "price_range_high": 4.9,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 1.45,
+    "rationale": "Calibrated against 10 high-need franchises (composite 66.9/100). Form adjustment +1.45 Cr; capped by richest interested team's usable purse."
+  },
+  "Ravi Singh": {
+    "fair_price_cr": 1.47,
+    "price_range_low": 1.03,
+    "price_range_high": 2.06,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "SDNV Prasad": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Siddharth Joon": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Tejasvi Dahiya": {
+    "fair_price_cr": 1.56,
+    "price_range_low": 1.09,
+    "price_range_high": 2.18,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.8/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Yash Dalal": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Abhilash Shetty": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Mohammed Izhar": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Money Grewal": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Naman Tiwari": {
+    "fair_price_cr": 1.64,
+    "price_range_low": 1.15,
+    "price_range_high": 2.3,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 66.6/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Onkar Tarmale": {
+    "fair_price_cr": 1.56,
+    "price_range_low": 1.09,
+    "price_range_high": 2.18,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.8/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Pratyush Kumar": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Raj Limbani": {
+    "fair_price_cr": 3.5,
+    "price_range_low": 2.45,
+    "price_range_high": 4.9,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 1.3,
+    "rationale": "Calibrated against 8 high-need franchises (composite 75.2/100). Form adjustment +1.30 Cr; capped by richest interested team's usable purse."
+  },
+  "Satyanarayana Raju": {
+    "fair_price_cr": 3.5,
+    "price_range_low": 2.45,
+    "price_range_high": 4.9,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 1.55,
+    "rationale": "Calibrated against 10 high-need franchises (composite 71.9/100). Form adjustment +1.55 Cr; capped by richest interested team's usable purse."
+  },
+  "Badal Rawat": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Bailapudi Yeswanth": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Gurdeep Singh Sodhi": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Kartik Chadha": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Kumar Kartikeya": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Mayank Markande": {
+    "fair_price_cr": 1.32,
+    "price_range_low": 0.92,
+    "price_range_high": 1.85,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 58.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Satvik Deswal": {
+    "fair_price_cr": 1.64,
+    "price_range_low": 1.15,
+    "price_range_high": 2.3,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 66.6/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Shivam Shukla": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Dan Lawrence": {
+    "fair_price_cr": 16.88,
+    "price_range_low": 11.82,
+    "price_range_high": 23.63,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 10 high-need franchises (composite 79.6/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "James Coles": {
+    "fair_price_cr": 5.49,
+    "price_range_low": 3.84,
+    "price_range_high": 7.69,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 77.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Keemo Paul": {
+    "fair_price_cr": 10.7,
+    "price_range_low": 7.49,
+    "price_range_high": 14.98,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 76.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Michael Bracewell": {
+    "fair_price_cr": 13.43,
+    "price_range_low": 9.4,
+    "price_range_high": 18.8,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 74.1/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Nikhil Chaudhary": {
+    "fair_price_cr": 5.88,
+    "price_range_low": 4.12,
+    "price_range_high": 8.23,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 69.2/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Tom Curran": {
+    "fair_price_cr": 15.37,
+    "price_range_low": 10.76,
+    "price_range_high": 21.52,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 10 high-need franchises (composite 75.6/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Wiaan Mulder": {
+    "fair_price_cr": 16.88,
+    "price_range_low": 11.82,
+    "price_range_high": 23.63,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 10 high-need franchises (composite 79.6/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Will Sutherland": {
+    "fair_price_cr": 4.61,
+    "price_range_low": 3.23,
+    "price_range_high": 6.45,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 70.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Kuldeep Sen": {
+    "fair_price_cr": 4.41,
+    "price_range_low": 3.09,
+    "price_range_high": 6.17,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 69.2/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Mahli Beardman": {
+    "fair_price_cr": 19.52,
+    "price_range_low": 13.66,
+    "price_range_high": 27.33,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 10 high-need franchises (composite 86.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Riley Meredith": {
+    "fair_price_cr": 9.63,
+    "price_range_low": 6.74,
+    "price_range_high": 13.48,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 72.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Shamar Joseph": {
+    "fair_price_cr": 4.61,
+    "price_range_low": 3.23,
+    "price_range_high": 6.45,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 70.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Shivam Mavi": {
+    "fair_price_cr": 4.92,
+    "price_range_low": 3.44,
+    "price_range_high": 6.89,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 73.2/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Sonny Baker": {
+    "fair_price_cr": 18.78,
+    "price_range_low": 13.15,
+    "price_range_high": 26.29,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 10 high-need franchises (composite 84.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Spencer Johnson": {
+    "fair_price_cr": 16.27,
+    "price_range_low": 11.39,
+    "price_range_high": 22.78,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 10 high-need franchises (composite 78.0/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Umran Malik": {
+    "fair_price_cr": 4.92,
+    "price_range_low": 3.44,
+    "price_range_high": 6.89,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 73.2/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Aaryavir Sehwag": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Abhinav Manohar": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Ashwin Hebbar": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Atharva Taide": {
+    "fair_price_cr": 3.5,
+    "price_range_low": 2.45,
+    "price_range_high": 4.9,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 1.5,
+    "rationale": "Calibrated against 10 high-need franchises (composite 71.4/100). Form adjustment +1.50 Cr; capped by richest interested team's usable purse."
+  },
+  "Balasubramaniam Sachin": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Kodimela Himateja": {
+    "fair_price_cr": 1.38,
+    "price_range_low": 0.97,
+    "price_range_high": 1.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 60.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Shikhar Mohan": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Vihaan Malhotra": {
+    "fair_price_cr": 1.64,
+    "price_range_low": 1.15,
+    "price_range_high": 2.3,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 66.6/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Emanjot Singh Chahal": {
+    "fair_price_cr": 1.64,
+    "price_range_low": 1.15,
+    "price_range_high": 2.3,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 66.6/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Karan Lal": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Mangesh Yadav": {
+    "fair_price_cr": 1.56,
+    "price_range_low": 1.09,
+    "price_range_high": 2.18,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.8/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Md Kounain Quraishi": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Nachiket Bhute": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Samant Jakhar": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Sanvir Singh": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Yudhvir Singh": {
+    "fair_price_cr": 1.32,
+    "price_range_low": 0.92,
+    "price_range_high": 1.85,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 58.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Andries Gous": {
+    "fair_price_cr": 2.07,
+    "price_range_low": 1.45,
+    "price_range_high": 2.9,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.5/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Aryan Juyal": {
+    "fair_price_cr": 1.38,
+    "price_range_low": 0.97,
+    "price_range_high": 1.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 60.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Harvansh Pangalia": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Harvik Desai": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Kunal Chandela": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Kunal Singh Rathore": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Robin Minz": {
+    "fair_price_cr": 1.56,
+    "price_range_low": 1.09,
+    "price_range_high": 2.18,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.8/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Ruchit Ahir": {
+    "fair_price_cr": 1.32,
+    "price_range_low": 0.92,
+    "price_range_high": 1.85,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 58.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Chetan Sakariya": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Harsh Raj": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Ishant Sharma": {
+    "fair_price_cr": 1.93,
+    "price_range_low": 1.35,
+    "price_range_high": 2.7,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 53.3/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "M Nidheesh": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 50.9/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Rishabh Rajput": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Safvan Patel": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Simarjeet Singh": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Vivek Shelar": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Amit Kumar": {
+    "fair_price_cr": 1.56,
+    "price_range_low": 1.09,
+    "price_range_high": 2.18,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.8/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Jhathavedh Subramanyan": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Karthik B Nair": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Mohit Rathee": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Rahul Bhutra": {
+    "fair_price_cr": 1.38,
+    "price_range_low": 0.97,
+    "price_range_high": 1.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 60.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Rohan Bhutra": {
+    "fair_price_cr": 1.38,
+    "price_range_low": 0.97,
+    "price_range_high": 1.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 60.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Vignesh Puthur": {
+    "fair_price_cr": 1.32,
+    "price_range_low": 0.92,
+    "price_range_high": 1.85,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 58.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Vishal Nishad": {
+    "fair_price_cr": 1.64,
+    "price_range_low": 1.15,
+    "price_range_high": 2.3,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 66.6/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Daniel Sams": {
+    "fair_price_cr": 9.24,
+    "price_range_low": 6.47,
+    "price_range_high": 12.94,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 70.9/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "David Wiese": {
+    "fair_price_cr": 9.24,
+    "price_range_low": 6.47,
+    "price_range_high": 12.94,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 70.9/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Matthew Forde": {
+    "fair_price_cr": 9.29,
+    "price_range_low": 6.5,
+    "price_range_high": 13.01,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 78.0/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Mohammad Nabi": {
+    "fair_price_cr": 5.64,
+    "price_range_low": 3.95,
+    "price_range_high": 7.9,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 67.7/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Nqobani Mokoena": {
+    "fair_price_cr": 5.49,
+    "price_range_low": 3.84,
+    "price_range_high": 7.69,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 77.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Roston Chase": {
+    "fair_price_cr": 3.95,
+    "price_range_low": 2.77,
+    "price_range_high": 5.53,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 65.3/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Adam Milne": {
+    "fair_price_cr": 15.71,
+    "price_range_low": 11.0,
+    "price_range_high": 21.99,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 10 high-need franchises (composite 76.5/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Blessing Muzarabani": {
+    "fair_price_cr": 4.41,
+    "price_range_low": 3.09,
+    "price_range_high": 6.17,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 69.2/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Dilshan Madushanka": {
+    "fair_price_cr": 4.92,
+    "price_range_low": 3.44,
+    "price_range_high": 6.89,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 73.2/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Fazalhaq Farooqi": {
+    "fair_price_cr": 16.88,
+    "price_range_low": 11.82,
+    "price_range_high": 23.63,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 10 high-need franchises (composite 79.6/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Gerald Coetzee": {
+    "fair_price_cr": 17.81,
+    "price_range_low": 12.47,
+    "price_range_high": 24.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 10 high-need franchises (composite 82.0/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Ottneil Baartman": {
+    "fair_price_cr": 5.64,
+    "price_range_low": 3.95,
+    "price_range_high": 7.9,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 67.7/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Umesh Yadav": {
+    "fair_price_cr": 5.64,
+    "price_range_low": 3.95,
+    "price_range_high": 7.9,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 67.7/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Will O'Rourke": {
+    "fair_price_cr": 17.97,
+    "price_range_low": 12.58,
+    "price_range_high": 25.16,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 10 high-need franchises (composite 82.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Ajay Mandal": {
+    "fair_price_cr": 1.19,
+    "price_range_low": 0.83,
+    "price_range_high": 1.67,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 54.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Aman Mokhade": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Ankit Kumar": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Anmolpreet Singh": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Jay Jain": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Manan Vohra": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 50.9/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Paul Walter": {
+    "fair_price_cr": 1.91,
+    "price_range_low": 1.34,
+    "price_range_high": 2.67,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Rahul Kumar": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Arjun Rajput": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Ayush Vartak": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Deepesh Devendran": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Kartik Yadav": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Mohit Ulva": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "R S Ambrish": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Tripuresh Singh": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Varun Bisht": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Abhishek Pathak": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Aditya Raval": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Ashish Siwach": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Athish SR": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Dinesh Bana": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Hardik Tamore": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Rituraj Sharma": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Tushar Raheja": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Jakeem Pollard": {
+    "fair_price_cr": 2.04,
+    "price_range_low": 1.43,
+    "price_range_high": 2.86,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "KM Asif": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 50.9/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Kuldip Yadav": {
+    "fair_price_cr": 1.19,
+    "price_range_low": 0.83,
+    "price_range_high": 1.67,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 54.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Navpreet Singh": {
+    "fair_price_cr": 1.38,
+    "price_range_low": 0.97,
+    "price_range_high": 1.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 60.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Pranav Ragavendra": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Sahil Bhaskar": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Sayan Ghosh": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 50.9/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Tom Balkin": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Aniket Rahal": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Jassinder Singh": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Jikku Bright": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Jishan Adil": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Khairullah Nikmal": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Mayur Patel": {
+    "fair_price_cr": 1.38,
+    "price_range_low": 0.97,
+    "price_range_high": 1.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 60.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Ramesh Kumar": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Tejpreet Singh": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Chris Green": {
+    "fair_price_cr": 3.95,
+    "price_range_low": 2.77,
+    "price_range_high": 5.53,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 65.3/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Dunith Wellalage": {
+    "fair_price_cr": 7.43,
+    "price_range_low": 5.2,
+    "price_range_high": 10.4,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 78.0/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Eathan Bosch": {
+    "fair_price_cr": 4.61,
+    "price_range_low": 3.23,
+    "price_range_high": 6.45,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 70.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Jason Smith": {
+    "fair_price_cr": 4.12,
+    "price_range_low": 2.88,
+    "price_range_high": 5.77,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 66.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Zak Foulkes": {
+    "fair_price_cr": 8.59,
+    "price_range_low": 6.01,
+    "price_range_high": 12.03,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS",
+      "RCB",
+      "GT"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 10 high-need franchises (composite 80.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Billy Stanlake": {
+    "fair_price_cr": 7.35,
+    "price_range_low": 5.14,
+    "price_range_high": 10.29,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 69.2/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Dushmantha Chameera": {
+    "fair_price_cr": 6.03,
+    "price_range_low": 4.22,
+    "price_range_high": 8.44,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 70.1/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Kwena Maphaka": {
+    "fair_price_cr": 5.83,
+    "price_range_low": 4.08,
+    "price_range_high": 8.16,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 79.8/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Lizaad Williams": {
+    "fair_price_cr": 3.95,
+    "price_range_low": 2.77,
+    "price_range_high": 5.53,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 65.3/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Matthew Fisher": {
+    "fair_price_cr": 6.56,
+    "price_range_low": 4.59,
+    "price_range_high": 9.18,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 73.2/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Aarya Desai": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Adarsh Singh": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Danish Malewar": {
+    "fair_price_cr": 1.56,
+    "price_range_low": 1.09,
+    "price_range_high": 2.18,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.8/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Parth Choudhary": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Rohan Kunnummal": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Sachin Yadav": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Salman Nizar": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Yajas Sharma": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Aman Bhadoriya": {
+    "fair_price_cr": 1.38,
+    "price_range_low": 0.97,
+    "price_range_high": 1.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 60.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Arjun Azad": {
+    "fair_price_cr": 1.38,
+    "price_range_low": 0.97,
+    "price_range_high": 1.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 60.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Aryaman Singh": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Maxwell Swaminathan": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Pugazhendi Akash": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Ritik Tada": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Sunny Sandhu": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Yash Kadam": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Anshuman Hooda": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Arbind Rai": {
+    "fair_price_cr": 1.38,
+    "price_range_low": 0.97,
+    "price_range_high": 1.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 60.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Atif Mushtaq": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Ishant Bhardwaj": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "JJ Basson": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Rakshan Readdi": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Vidwath Kaverappa": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Vijay Kumar": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Blair Tickner": {
+    "fair_price_cr": 5.64,
+    "price_range_low": 3.95,
+    "price_range_high": 7.9,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 67.7/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Jayden Seales": {
+    "fair_price_cr": 11.49,
+    "price_range_low": 8.04,
+    "price_range_high": 16.09,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 79.2/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Matthew Potts": {
+    "fair_price_cr": 4.61,
+    "price_range_low": 3.23,
+    "price_range_high": 6.45,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 70.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Reece Topley": {
+    "fair_price_cr": 3.95,
+    "price_range_low": 2.77,
+    "price_range_high": 5.53,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 65.3/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Richard Gleeson": {
+    "fair_price_cr": 9.86,
+    "price_range_low": 6.9,
+    "price_range_high": 13.8,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 73.3/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Anirudh Singh": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Anmol Sharma": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Matthew de Villiers": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Musaif Ajaz": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Rahul Raj Namala": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Atharva Ankolekar": {
+    "fair_price_cr": 1.32,
+    "price_range_low": 0.92,
+    "price_range_high": 1.85,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 58.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Daksh Kamra": {
+    "fair_price_cr": 1.56,
+    "price_range_low": 1.09,
+    "price_range_high": 2.18,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.8/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Dev Lakra": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Eden Apple Tom": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Jordan Thompson": {
+    "fair_price_cr": 1.91,
+    "price_range_low": 1.34,
+    "price_range_high": 2.67,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Madhav Singh Pathania": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Sairaj Patil": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Swapnil Singh": {
+    "fair_price_cr": 1.16,
+    "price_range_low": 0.81,
+    "price_range_high": 1.62,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 53.3/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Divansh Rawat": {
+    "fair_price_cr": 2.55,
+    "price_range_low": 1.78,
+    "price_range_high": 3.57,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Ganesh Suthar": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Jitender Rana": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Lalit Yadav": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Manit Jasrotia": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Parush Mandal": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Dheeraj Kumar": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "S Sooraj Varma": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Shubham Khajuria": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Sumeir Zaveri": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Yash Bhatia": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Aman Khan": {
+    "fair_price_cr": 1.19,
+    "price_range_low": 0.83,
+    "price_range_high": 1.67,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 54.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Atit Sheth": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Chiragvir Dhindsa": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Hrithik Shokeen": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Mayank Rawat": {
+    "fair_price_cr": 1.32,
+    "price_range_low": 0.92,
+    "price_range_high": 1.85,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 58.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Praveen Dubey": {
+    "fair_price_cr": 1.16,
+    "price_range_low": 0.81,
+    "price_range_high": 1.62,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 53.3/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Tanush Kotian": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Yuvraj Chaudhary": {
+    "fair_price_cr": 1.38,
+    "price_range_low": 0.97,
+    "price_range_high": 1.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 60.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Ajay Yadav": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Gideon Peters": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Harsh Tanna": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Irfan Umair": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Sayed Irfan Aftab": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Sunil Kumar": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Divyansh Joshi": {
+    "fair_price_cr": 1.38,
+    "price_range_low": 0.97,
+    "price_range_high": 1.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 60.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Kartik Siddhu": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "R Rajkumar": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 50.9/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Rajandeep Singh": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Sammar Gajjar": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Shubhang Hegde": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Vanshaj Sharma": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Yash Dabas": {
+    "fair_price_cr": 1.53,
+    "price_range_low": 1.07,
+    "price_range_high": 2.14,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.2/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Amshi de Silva": {
+    "fair_price_cr": 2.08,
+    "price_range_low": 1.46,
+    "price_range_high": 2.91,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 64.8/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Aryan Pandey": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Ashwanth Valthapa": {
+    "fair_price_cr": 1.38,
+    "price_range_low": 0.97,
+    "price_range_high": 1.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 60.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Harsh Tyagi": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Luckyraj Vaghela": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Mopada Ravikiran": {
+    "fair_price_cr": 1.46,
+    "price_range_low": 1.02,
+    "price_range_high": 2.04,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.2,
+    "rationale": "Calibrated against 8 high-need franchises (composite 62.4/100). Form adjustment +0.20 Cr; capped by richest interested team's usable purse."
+  },
+  "Rohit Kumar": {
+    "fair_price_cr": 1.38,
+    "price_range_low": 0.97,
+    "price_range_high": 1.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 60.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Yash Rathod": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Ankit Dabas": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": -0.15,
+    "rationale": "Calibrated against 8 high-need franchises (composite 50.9/100). Form adjustment -0.15 Cr; capped by richest interested team's usable purse."
+  },
+  "Irfan ul-Haq": {
+    "fair_price_cr": 1.14,
+    "price_range_low": 0.8,
+    "price_range_high": 1.6,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 52.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Jitender Pal": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Jonty Sidhu": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Pavan Shankar": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Rohan Rana": {
+    "fair_price_cr": 1.38,
+    "price_range_low": 0.97,
+    "price_range_high": 1.93,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 60.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Siddhant Bansal": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  },
+  "Sumit Sharma": {
+    "fair_price_cr": 1.24,
+    "price_range_low": 0.87,
+    "price_range_high": 1.74,
+    "demand_teams": [
+      "LSG",
+      "KKR",
+      "SRH",
+      "DC",
+      "MI",
+      "CSK",
+      "RR",
+      "PBKS"
+    ],
+    "form_adjustment": 0.0,
+    "rationale": "Calibrated against 8 high-need franchises (composite 56.4/100). Form adjustment +0.00 Cr; capped by richest interested team's usable purse."
+  }
+}

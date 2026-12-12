@@ -1,0 +1,1310 @@
+{
+  "CSK": [
+    {
+      "name": "Akeal Hosein",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 200,
+      "price_cr": 2.0
+    },
+    {
+      "name": "Anshul Kamboj",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 340,
+      "price_cr": 3.4
+    },
+    {
+      "name": "Ayush Mhatre",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Dewald Brevis",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 220,
+      "price_cr": 2.2
+    },
+    {
+      "name": "Gurjapneet Singh",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 220,
+      "price_cr": 2.2
+    },
+    {
+      "name": "Jack Edwards",
+      "overseas": true,
+      "traded": true,
+      "price_lakhs": 300,
+      "price_cr": 3.0
+    },
+    {
+      "name": "Jamie Overton",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 150,
+      "price_cr": 1.5
+    },
+    {
+      "name": "Kartik Sharma",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1420,
+      "price_cr": 14.2
+    },
+    {
+      "name": "Liam Livingstone",
+      "overseas": true,
+      "traded": true,
+      "price_lakhs": 600,
+      "price_cr": 6.0
+    },
+    {
+      "name": "Mukesh Choudhary",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Noor Ahmad",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 1000,
+      "price_cr": 10.0
+    },
+    {
+      "name": "Rahul Chahar",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 520,
+      "price_cr": 5.2
+    },
+    {
+      "name": "Ramakrishna Ghosh",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Ruturaj Gaikwad",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1800,
+      "price_cr": 18.0
+    },
+    {
+      "name": "Sanju Samson",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1800,
+      "price_cr": 18.0
+    },
+    {
+      "name": "Sarfaraz Khan",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 75,
+      "price_cr": 0.75
+    },
+    {
+      "name": "Shivam Dube",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1200,
+      "price_cr": 12.0
+    },
+    {
+      "name": "Shreyas Gopal",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Urvil Patel",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    }
+  ],
+  "DC": [
+    {
+      "name": "Ashutosh Sharma",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 380,
+      "price_cr": 3.8
+    },
+    {
+      "name": "Auqib Dar",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 840,
+      "price_cr": 8.4
+    },
+    {
+      "name": "Axar Patel",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1650,
+      "price_cr": 16.5
+    },
+    {
+      "name": "David Miller",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 200,
+      "price_cr": 2.0
+    },
+    {
+      "name": "KL Rahul",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1400,
+      "price_cr": 14.0
+    },
+    {
+      "name": "Kyle Jamieson",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 200,
+      "price_cr": 2.0
+    },
+    {
+      "name": "Lungisani Ngidi",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 200,
+      "price_cr": 2.0
+    },
+    {
+      "name": "Madhav Tiwari",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 40,
+      "price_cr": 0.4
+    },
+    {
+      "name": "Mukesh Kumar",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 800,
+      "price_cr": 8.0
+    },
+    {
+      "name": "Prithvi Shaw",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 75,
+      "price_cr": 0.75
+    },
+    {
+      "name": "Rishabh Pant",
+      "overseas": false,
+      "traded": true,
+      "price_lakhs": 1500,
+      "price_cr": 15.0
+    },
+    {
+      "name": "Sameer Rizvi",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 95,
+      "price_cr": 0.95
+    },
+    {
+      "name": "Tripurana Vijay",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Tristan Stubbs",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 1000,
+      "price_cr": 10.0
+    },
+    {
+      "name": "Vipraj Nigam",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 50,
+      "price_cr": 0.5
+    },
+    {
+      "name": "Zeeshan Ansari",
+      "overseas": false,
+      "traded": true,
+      "price_lakhs": 40,
+      "price_cr": 0.4
+    }
+  ],
+  "GT": [
+    {
+      "name": "Anuj Rawat",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Ashok Sharma",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 90,
+      "price_cr": 0.9
+    },
+    {
+      "name": "Glenn Phillips",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 200,
+      "price_cr": 2.0
+    },
+    {
+      "name": "Gurnoor Singh Brar",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 130,
+      "price_cr": 1.3
+    },
+    {
+      "name": "Harshal Patel",
+      "overseas": false,
+      "traded": true,
+      "price_lakhs": 400,
+      "price_cr": 4.0
+    },
+    {
+      "name": "Jason Holder",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 700,
+      "price_cr": 7.0
+    },
+    {
+      "name": "Jayant Yadav",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 75,
+      "price_cr": 0.75
+    },
+    {
+      "name": "Jos Buttler",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 1575,
+      "price_cr": 15.75
+    },
+    {
+      "name": "Kagiso Rabada",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 1075,
+      "price_cr": 10.75
+    },
+    {
+      "name": "Kumar Kushagra",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 65,
+      "price_cr": 0.65
+    },
+    {
+      "name": "Manav Suthar",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Mohammad Siraj",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1225,
+      "price_cr": 12.25
+    },
+    {
+      "name": "Mohd. Arshad Khan",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 130,
+      "price_cr": 1.3
+    },
+    {
+      "name": "Nishant Sindhu",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Prasidh Krishna",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 950,
+      "price_cr": 9.5
+    },
+    {
+      "name": "R. Sai Kishore",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 200,
+      "price_cr": 2.0
+    },
+    {
+      "name": "Rahul Tewatia",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 400,
+      "price_cr": 4.0
+    },
+    {
+      "name": "Rashid Khan",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 1800,
+      "price_cr": 18.0
+    },
+    {
+      "name": "Sai Sudharsan",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 850,
+      "price_cr": 8.5
+    },
+    {
+      "name": "Shubman Gill",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1650,
+      "price_cr": 16.5
+    },
+    {
+      "name": "Tom Banton",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 200,
+      "price_cr": 2.0
+    },
+    {
+      "name": "Washington Sundar",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 320,
+      "price_cr": 3.2
+    }
+  ],
+  "KKR": [
+    {
+      "name": "Angkrish Raghuvanshi",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 300,
+      "price_cr": 3.0
+    },
+    {
+      "name": "Anukul Roy",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 40,
+      "price_cr": 0.4
+    },
+    {
+      "name": "Cameron Green",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 2520,
+      "price_cr": 25.2
+    },
+    {
+      "name": "Finn Allen",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 200,
+      "price_cr": 2.0
+    },
+    {
+      "name": "Harshit Rana",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 400,
+      "price_cr": 4.0
+    },
+    {
+      "name": "Kartik Tyagi",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Manish Pandey",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 75,
+      "price_cr": 0.75
+    },
+    {
+      "name": "Prashant Solanki",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Ramandeep Singh",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 400,
+      "price_cr": 4.0
+    },
+    {
+      "name": "Rinku Singh",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1300,
+      "price_cr": 13.0
+    },
+    {
+      "name": "Rovman Powell",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 150,
+      "price_cr": 1.5
+    },
+    {
+      "name": "Sarthak Ranjan",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Saurabh Dubey",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Sunil Narine",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 1200,
+      "price_cr": 12.0
+    },
+    {
+      "name": "Tim Seifert",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 150,
+      "price_cr": 1.5
+    },
+    {
+      "name": "Vaibhav Arora",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 180,
+      "price_cr": 1.8
+    },
+    {
+      "name": "Varun Chakaravarthy",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1200,
+      "price_cr": 12.0
+    }
+  ],
+  "LSG": [
+    {
+      "name": "Abdul Samad",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 420,
+      "price_cr": 4.2
+    },
+    {
+      "name": "Aiden Markram",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 200,
+      "price_cr": 2.0
+    },
+    {
+      "name": "Akash Singh",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Akshat Raghuwanshi",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 220,
+      "price_cr": 2.2
+    },
+    {
+      "name": "Arjun Tendulkar",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Arshin Kulkarni",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Ayush Badoni",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 400,
+      "price_cr": 4.0
+    },
+    {
+      "name": "Digvesh Rathi",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Josh Inglis",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 860,
+      "price_cr": 8.6
+    },
+    {
+      "name": "Kuldeep Yadav",
+      "overseas": false,
+      "traded": true,
+      "price_lakhs": 1325,
+      "price_cr": 13.25
+    },
+    {
+      "name": "Mayank Yadav",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1100,
+      "price_cr": 11.0
+    },
+    {
+      "name": "Mitchell Marsh",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 340,
+      "price_cr": 3.4
+    },
+    {
+      "name": "Mohsin Khan",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 400,
+      "price_cr": 4.0
+    },
+    {
+      "name": "Mukul Choudhary",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 260,
+      "price_cr": 2.6
+    },
+    {
+      "name": "Nicholas Pooran",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 2100,
+      "price_cr": 21.0
+    },
+    {
+      "name": "Prince Yadav",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Sam Curran",
+      "overseas": true,
+      "traded": true,
+      "price_lakhs": 240,
+      "price_cr": 2.4
+    },
+    {
+      "name": "Shahbaz Ahmed",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 240,
+      "price_cr": 2.4
+    }
+  ],
+  "MI": [
+    {
+      "name": "Arshdeep Singh",
+      "overseas": false,
+      "traded": true,
+      "price_lakhs": 1800,
+      "price_cr": 18.0
+    },
+    {
+      "name": "Ashwani Kumar",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Corbin Bosch",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 75,
+      "price_cr": 0.75
+    },
+    {
+      "name": "Jasprit Bumrah",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1800,
+      "price_cr": 18.0
+    },
+    {
+      "name": "Mitchell Santner",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 200,
+      "price_cr": 2.0
+    },
+    {
+      "name": "Naman Dhir",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 525,
+      "price_cr": 5.25
+    },
+    {
+      "name": "Quinton de Kock",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 100,
+      "price_cr": 1.0
+    },
+    {
+      "name": "Raghu Sharma",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Raj Angad Bawa",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Rohit Sharma",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1630,
+      "price_cr": 16.3
+    },
+    {
+      "name": "Ryan Rickelton",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 100,
+      "price_cr": 1.0
+    },
+    {
+      "name": "Shardul Thakur",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 200,
+      "price_cr": 2.0
+    },
+    {
+      "name": "Sherfane Rutherford",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 260,
+      "price_cr": 2.6
+    },
+    {
+      "name": "Suryakumar Yadav",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1635,
+      "price_cr": 16.35
+    },
+    {
+      "name": "Tilak Varma",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 800,
+      "price_cr": 8.0
+    },
+    {
+      "name": "Will Jacks",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 525,
+      "price_cr": 5.25
+    }
+  ],
+  "PBKS": [
+    {
+      "name": "Azmatullah Omarzai",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 240,
+      "price_cr": 2.4
+    },
+    {
+      "name": "Ben Dwarshuis",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 440,
+      "price_cr": 4.4
+    },
+    {
+      "name": "Cooper Connolly",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 300,
+      "price_cr": 3.0
+    },
+    {
+      "name": "Hardik Pandya",
+      "overseas": false,
+      "traded": true,
+      "price_lakhs": 1800,
+      "price_cr": 18.0
+    },
+    {
+      "name": "Harnoor Pannu",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Harpreet Brar",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 150,
+      "price_cr": 1.5
+    },
+    {
+      "name": "Marco Jansen",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 700,
+      "price_cr": 7.0
+    },
+    {
+      "name": "Marcus Stoinis",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 1100,
+      "price_cr": 11.0
+    },
+    {
+      "name": "Musheer Khan",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Prabhsimran Singh",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 400,
+      "price_cr": 4.0
+    },
+    {
+      "name": "Priyansh Arya",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 380,
+      "price_cr": 3.8
+    },
+    {
+      "name": "Shashank Singh",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 550,
+      "price_cr": 5.5
+    },
+    {
+      "name": "Shreyas Iyer",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 2675,
+      "price_cr": 26.75
+    },
+    {
+      "name": "Suryansh Shedge",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Vishnu Vinod",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 95,
+      "price_cr": 0.95
+    },
+    {
+      "name": "Vyshak Vijaykumar",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 180,
+      "price_cr": 1.8
+    },
+    {
+      "name": "Xavier Bartlett",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 80,
+      "price_cr": 0.8
+    },
+    {
+      "name": "Yash Thakur",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 160,
+      "price_cr": 1.6
+    },
+    {
+      "name": "Yuzvendra Chahal",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1800,
+      "price_cr": 18.0
+    }
+  ],
+  "RR": [
+    {
+      "name": "Aman Rao Perala",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Brijesh Sharma",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Dasun Shanaka",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 200,
+      "price_cr": 2.0
+    },
+    {
+      "name": "Dhruv Jurel",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1400,
+      "price_cr": 14.0
+    },
+    {
+      "name": "Donovan Ferreira",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 100,
+      "price_cr": 1.0
+    },
+    {
+      "name": "Jofra Archer",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 1250,
+      "price_cr": 12.5
+    },
+    {
+      "name": "Lhuan-dre Pretorius",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Manimaran Siddharth",
+      "overseas": false,
+      "traded": true,
+      "price_lakhs": 75,
+      "price_cr": 0.75
+    },
+    {
+      "name": "Mohammed Shami",
+      "overseas": false,
+      "traded": true,
+      "price_lakhs": 800,
+      "price_cr": 8.0
+    },
+    {
+      "name": "Nandre Burger",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 350,
+      "price_cr": 3.5
+    },
+    {
+      "name": "Ravi Bishnoi",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 720,
+      "price_cr": 7.2
+    },
+    {
+      "name": "Ravindra Jadeja",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1400,
+      "price_cr": 14.0
+    },
+    {
+      "name": "Riyan Parag",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1400,
+      "price_cr": 14.0
+    },
+    {
+      "name": "Sandeep Sharma",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 400,
+      "price_cr": 4.0
+    },
+    {
+      "name": "Shubham Dubey",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 80,
+      "price_cr": 0.8
+    },
+    {
+      "name": "Sushant Mishra",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 90,
+      "price_cr": 0.9
+    },
+    {
+      "name": "Vaibhav Sooryavanshi",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 110,
+      "price_cr": 1.1
+    },
+    {
+      "name": "Yash Raj Punja",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Yashasvi Jaiswal",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1800,
+      "price_cr": 18.0
+    }
+  ],
+  "RCB": [
+    {
+      "name": "Abhinandan Singh",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Bhuvneshwar Kumar",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1075,
+      "price_cr": 10.75
+    },
+    {
+      "name": "Devdutt Padikkal",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 200,
+      "price_cr": 2.0
+    },
+    {
+      "name": "Jacob Duffy",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 200,
+      "price_cr": 2.0
+    },
+    {
+      "name": "Jitesh Sharma",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1100,
+      "price_cr": 11.0
+    },
+    {
+      "name": "Jordan Cox",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 75,
+      "price_cr": 0.75
+    },
+    {
+      "name": "Josh Hazlewood",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 1250,
+      "price_cr": 12.5
+    },
+    {
+      "name": "Kanishk Chouhan",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Krunal Pandya",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 575,
+      "price_cr": 5.75
+    },
+    {
+      "name": "Nuwan Thushara",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 160,
+      "price_cr": 1.6
+    },
+    {
+      "name": "Phil Salt",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 1150,
+      "price_cr": 11.5
+    },
+    {
+      "name": "Rajat Patidar",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1100,
+      "price_cr": 11.0
+    },
+    {
+      "name": "Rasikh Dar",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 600,
+      "price_cr": 6.0
+    },
+    {
+      "name": "Romario Shepherd",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 150,
+      "price_cr": 1.5
+    },
+    {
+      "name": "Suyash Sharma",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 260,
+      "price_cr": 2.6
+    },
+    {
+      "name": "Tim David",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 300,
+      "price_cr": 3.0
+    },
+    {
+      "name": "Venkatesh Iyer",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 700,
+      "price_cr": 7.0
+    },
+    {
+      "name": "Vicky Ostwal",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Virat Kohli",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 2100,
+      "price_cr": 21.0
+    },
+    {
+      "name": "Yash Dayal",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 500,
+      "price_cr": 5.0
+    }
+  ],
+  "SRH": [
+    {
+      "name": "Abhishek Sharma",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1400,
+      "price_cr": 14.0
+    },
+    {
+      "name": "Aniket Verma",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Brydon Carse",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 100,
+      "price_cr": 1.0
+    },
+    {
+      "name": "Eshan Malinga",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 120,
+      "price_cr": 1.2
+    },
+    {
+      "name": "Harsh Dubey",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Heinrich Klaasen",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 2300,
+      "price_cr": 23.0
+    },
+    {
+      "name": "Ishan Kishan",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 1125,
+      "price_cr": 11.25
+    },
+    {
+      "name": "Khaleel Ahmed",
+      "overseas": false,
+      "traded": true,
+      "price_lakhs": 480,
+      "price_cr": 4.8
+    },
+    {
+      "name": "Krains Fuletra",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Nathan Ellis",
+      "overseas": true,
+      "traded": true,
+      "price_lakhs": 200,
+      "price_cr": 2.0
+    },
+    {
+      "name": "Nitish Kumar Reddy",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 600,
+      "price_cr": 6.0
+    },
+    {
+      "name": "Pat Cummins",
+      "overseas": true,
+      "traded": false,
+      "price_lakhs": 1800,
+      "price_cr": 18.0
+    },
+    {
+      "name": "Praful Hinge",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Sakib Hussain",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Salil Arora",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 150,
+      "price_cr": 1.5
+    },
+    {
+      "name": "Shivang Kumar",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "Smaran Ravichandran",
+      "overseas": false,
+      "traded": false,
+      "price_lakhs": 30,
+      "price_cr": 0.3
+    },
+    {
+      "name": "T. Natarajan",
+      "overseas": false,
+      "traded": true,
+      "price_lakhs": 500,
+      "price_cr": 5.0
+    }
+  ]
+}

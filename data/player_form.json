@@ -1,0 +1,62 @@
+{
+  "Atharva Taide": {
+    "form_score": 0.664,
+    "form_trend": 1.03,
+    "confidence": 1,
+    "sample_innings": 9,
+    "flags": {
+      "breakout": false,
+      "emerging": true,
+      "slump": false
+    },
+    "recent_summary": "SMAT 537r @ SR 157 vs par 138"
+  },
+  "Mohammed Azharuddeen": {
+    "form_score": 0.73,
+    "form_trend": 1.5,
+    "confidence": 1,
+    "sample_innings": 8,
+    "flags": {
+      "breakout": false,
+      "emerging": true,
+      "slump": false
+    },
+    "recent_summary": "SMAT 448r @ SR 177 vs par 138"
+  },
+  "Yash Dhull": {
+    "form_score": 0.77,
+    "form_trend": 1.79,
+    "confidence": 1,
+    "sample_innings": 8,
+    "flags": {
+      "breakout": true,
+      "emerging": false,
+      "slump": false
+    },
+    "recent_summary": "SMAT 447r @ SR 184 vs par 138"
+  },
+  "Satyanarayana Raju": {
+    "form_score": 0.922,
+    "form_trend": 2.87,
+    "confidence": 1,
+    "sample_innings": 8,
+    "flags": {
+      "breakout": true,
+      "emerging": false,
+      "slump": false
+    },
+    "recent_summary": "SMAT 23w @ Econ 7.13"
+  },
+  "Raj Limbani": {
+    "form_score": 0.896,
+    "form_trend": 2.69,
+    "confidence": 1,
+    "sample_innings": 8,
+    "flags": {
+      "breakout": true,
+      "emerging": false,
+      "slump": false
+    },
+    "recent_summary": "SMAT 15w @ Econ 7.38"
+  }
+}

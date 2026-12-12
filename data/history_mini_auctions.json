@@ -1,0 +1,38 @@
+{
+  "mini_auction_benchmarks": [
+    {
+      "season": 2024,
+      "avg_sold": 72,
+      "unsold_pct": 0.78,
+      "over_15cr_count": 2,
+      "avg_sale_to_fair": 1.08
+    },
+    {
+      "season": 2026,
+      "avg_sold": 64,
+      "unsold_pct": 0.76,
+      "over_15cr_count": 2,
+      "avg_sale_to_fair": 1.1
+    }
+  ],
+  "target_distributions": {
+    "sold_min": 55,
+    "sold_max": 66,
+    "unsold_pct_min": 0.7,
+    "unsold_pct_max": 0.78,
+    "avg_sale_over_fair_min": 1.0,
+    "avg_sale_over_fair_max": 1.2,
+    "over_1_7x_fair_pct": [
+      0.08,
+      0.12
+    ],
+    "under_0_8x_fair_pct": [
+      0.1,
+      0.15
+    ],
+    "over_15cr_players": [
+      0,
+      3
+    ]
+  }
+}

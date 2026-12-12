@@ -1,0 +1,1082 @@
+{
+  "LSG": {
+    "team_code": "LSG",
+    "remaining_purse_cr": 47.45,
+    "available_slots": 7,
+    "available_overseas_slots": 3,
+    "os_spinner_needed": true,
+    "left_right_balance": "balanced",
+    "slots": {
+      "opener_1": {
+        "incumbent": "Abdul Samad",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from LSG retained squad (18/25, 5/8 OS, Rs 47.45Cr purse)."
+      },
+      "opener_2": {
+        "incumbent": "Aiden Markram",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from LSG retained squad (18/25, 5/8 OS, Rs 47.45Cr purse)."
+      },
+      "no_3": {
+        "incumbent": "Akash Singh",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from LSG retained squad (18/25, 5/8 OS, Rs 47.45Cr purse)."
+      },
+      "no_4": {
+        "incumbent": "Akshat Raghuwanshi",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from LSG retained squad (18/25, 5/8 OS, Rs 47.45Cr purse)."
+      },
+      "no_5": {
+        "incumbent": "Arjun Tendulkar",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from LSG retained squad (18/25, 5/8 OS, Rs 47.45Cr purse)."
+      },
+      "finisher": {
+        "incumbent": "Arshin Kulkarni",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from LSG retained squad (18/25, 5/8 OS, Rs 47.45Cr purse)."
+      },
+      "wicketkeeper": {
+        "incumbent": "Ayush Badoni",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from LSG retained squad (18/25, 5/8 OS, Rs 47.45Cr purse)."
+      },
+      "captain_leadership": {
+        "incumbent": "Digvesh Rathi",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from LSG retained squad (18/25, 5/8 OS, Rs 47.45Cr purse)."
+      },
+      "spin_allrounder": {
+        "incumbent": "Josh Inglis",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from LSG retained squad (18/25, 5/8 OS, Rs 47.45Cr purse)."
+      },
+      "pace_allrounder": {
+        "incumbent": "Kuldeep Yadav",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from LSG retained squad (18/25, 5/8 OS, Rs 47.45Cr purse)."
+      },
+      "lead_pace": {
+        "incumbent": "Mayank Yadav",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from LSG retained squad (18/25, 5/8 OS, Rs 47.45Cr purse)."
+      },
+      "powerplay_bowler": {
+        "incumbent": "Mitchell Marsh",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from LSG retained squad (18/25, 5/8 OS, Rs 47.45Cr purse)."
+      },
+      "death_bowler": {
+        "incumbent": "Mohsin Khan",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from LSG retained squad (18/25, 5/8 OS, Rs 47.45Cr purse)."
+      },
+      "primary_spinner": {
+        "incumbent": "Mukul Choudhary",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from LSG retained squad (18/25, 5/8 OS, Rs 47.45Cr purse)."
+      }
+    }
+  },
+  "KKR": {
+    "team_code": "KKR",
+    "remaining_purse_cr": 41.65,
+    "available_slots": 8,
+    "available_overseas_slots": 3,
+    "os_spinner_needed": true,
+    "left_right_balance": "needs_lhb_depth",
+    "slots": {
+      "opener_1": {
+        "incumbent": "Angkrish Raghuvanshi",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from KKR retained squad (17/25, 5/8 OS, Rs 41.65Cr purse)."
+      },
+      "opener_2": {
+        "incumbent": "Anukul Roy",
+        "slot_strength": "weak",
+        "priority": 5,
+        "verdict": "replace",
+        "reason": "Computed from KKR retained squad (17/25, 5/8 OS, Rs 41.65Cr purse)."
+      },
+      "no_3": {
+        "incumbent": "Cameron Green",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from KKR retained squad (17/25, 5/8 OS, Rs 41.65Cr purse)."
+      },
+      "no_4": {
+        "incumbent": "Finn Allen",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from KKR retained squad (17/25, 5/8 OS, Rs 41.65Cr purse)."
+      },
+      "no_5": {
+        "incumbent": "Harshit Rana",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from KKR retained squad (17/25, 5/8 OS, Rs 41.65Cr purse)."
+      },
+      "finisher": {
+        "incumbent": "Kartik Tyagi",
+        "slot_strength": "weak",
+        "priority": 5,
+        "verdict": "replace",
+        "reason": "Computed from KKR retained squad (17/25, 5/8 OS, Rs 41.65Cr purse)."
+      },
+      "wicketkeeper": {
+        "incumbent": "Manish Pandey",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from KKR retained squad (17/25, 5/8 OS, Rs 41.65Cr purse)."
+      },
+      "captain_leadership": {
+        "incumbent": "Prashant Solanki",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from KKR retained squad (17/25, 5/8 OS, Rs 41.65Cr purse)."
+      },
+      "spin_allrounder": {
+        "incumbent": "Ramandeep Singh",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from KKR retained squad (17/25, 5/8 OS, Rs 41.65Cr purse)."
+      },
+      "pace_allrounder": {
+        "incumbent": "Rinku Singh",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from KKR retained squad (17/25, 5/8 OS, Rs 41.65Cr purse)."
+      },
+      "lead_pace": {
+        "incumbent": "Rovman Powell",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from KKR retained squad (17/25, 5/8 OS, Rs 41.65Cr purse)."
+      },
+      "powerplay_bowler": {
+        "incumbent": "Sarthak Ranjan",
+        "slot_strength": "weak",
+        "priority": 5,
+        "verdict": "replace",
+        "reason": "Computed from KKR retained squad (17/25, 5/8 OS, Rs 41.65Cr purse)."
+      },
+      "death_bowler": {
+        "incumbent": "Saurabh Dubey",
+        "slot_strength": "weak",
+        "priority": 5,
+        "verdict": "replace",
+        "reason": "Computed from KKR retained squad (17/25, 5/8 OS, Rs 41.65Cr purse)."
+      },
+      "primary_spinner": {
+        "incumbent": "Sunil Narine",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from KKR retained squad (17/25, 5/8 OS, Rs 41.65Cr purse)."
+      }
+    }
+  },
+  "SRH": {
+    "team_code": "SRH",
+    "remaining_purse_cr": 40.15,
+    "available_slots": 7,
+    "available_overseas_slots": 3,
+    "os_spinner_needed": true,
+    "left_right_balance": "balanced",
+    "slots": {
+      "opener_1": {
+        "incumbent": "Abhishek Sharma",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from SRH retained squad (18/25, 5/8 OS, Rs 40.15Cr purse)."
+      },
+      "opener_2": {
+        "incumbent": "Aniket Verma",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from SRH retained squad (18/25, 5/8 OS, Rs 40.15Cr purse)."
+      },
+      "no_3": {
+        "incumbent": "Brydon Carse",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from SRH retained squad (18/25, 5/8 OS, Rs 40.15Cr purse)."
+      },
+      "no_4": {
+        "incumbent": "Eshan Malinga",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from SRH retained squad (18/25, 5/8 OS, Rs 40.15Cr purse)."
+      },
+      "no_5": {
+        "incumbent": "Harsh Dubey",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from SRH retained squad (18/25, 5/8 OS, Rs 40.15Cr purse)."
+      },
+      "finisher": {
+        "incumbent": "Heinrich Klaasen",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from SRH retained squad (18/25, 5/8 OS, Rs 40.15Cr purse)."
+      },
+      "wicketkeeper": {
+        "incumbent": "Ishan Kishan",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from SRH retained squad (18/25, 5/8 OS, Rs 40.15Cr purse)."
+      },
+      "captain_leadership": {
+        "incumbent": "Khaleel Ahmed",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from SRH retained squad (18/25, 5/8 OS, Rs 40.15Cr purse)."
+      },
+      "spin_allrounder": {
+        "incumbent": "Krains Fuletra",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from SRH retained squad (18/25, 5/8 OS, Rs 40.15Cr purse)."
+      },
+      "pace_allrounder": {
+        "incumbent": "Nathan Ellis",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from SRH retained squad (18/25, 5/8 OS, Rs 40.15Cr purse)."
+      },
+      "lead_pace": {
+        "incumbent": "Nitish Kumar Reddy",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from SRH retained squad (18/25, 5/8 OS, Rs 40.15Cr purse)."
+      },
+      "powerplay_bowler": {
+        "incumbent": "Pat Cummins",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from SRH retained squad (18/25, 5/8 OS, Rs 40.15Cr purse)."
+      },
+      "death_bowler": {
+        "incumbent": "Praful Hinge",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from SRH retained squad (18/25, 5/8 OS, Rs 40.15Cr purse)."
+      },
+      "primary_spinner": {
+        "incumbent": "Sakib Hussain",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from SRH retained squad (18/25, 5/8 OS, Rs 40.15Cr purse)."
+      }
+    }
+  },
+  "DC": {
+    "team_code": "DC",
+    "remaining_purse_cr": 39.5,
+    "available_slots": 9,
+    "available_overseas_slots": 4,
+    "os_spinner_needed": true,
+    "left_right_balance": "needs_lhb_depth",
+    "slots": {
+      "opener_1": {
+        "incumbent": "Ashutosh Sharma",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from DC retained squad (16/25, 4/8 OS, Rs 39.50Cr purse)."
+      },
+      "opener_2": {
+        "incumbent": "Auqib Dar",
+        "slot_strength": "weak",
+        "priority": 5,
+        "verdict": "replace",
+        "reason": "Computed from DC retained squad (16/25, 4/8 OS, Rs 39.50Cr purse)."
+      },
+      "no_3": {
+        "incumbent": "Axar Patel",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from DC retained squad (16/25, 4/8 OS, Rs 39.50Cr purse)."
+      },
+      "no_4": {
+        "incumbent": "David Miller",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from DC retained squad (16/25, 4/8 OS, Rs 39.50Cr purse)."
+      },
+      "no_5": {
+        "incumbent": "KL Rahul",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from DC retained squad (16/25, 4/8 OS, Rs 39.50Cr purse)."
+      },
+      "finisher": {
+        "incumbent": "Kyle Jamieson",
+        "slot_strength": "weak",
+        "priority": 5,
+        "verdict": "replace",
+        "reason": "Computed from DC retained squad (16/25, 4/8 OS, Rs 39.50Cr purse)."
+      },
+      "wicketkeeper": {
+        "incumbent": "Lungisani Ngidi",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from DC retained squad (16/25, 4/8 OS, Rs 39.50Cr purse)."
+      },
+      "captain_leadership": {
+        "incumbent": "Madhav Tiwari",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from DC retained squad (16/25, 4/8 OS, Rs 39.50Cr purse)."
+      },
+      "spin_allrounder": {
+        "incumbent": "Mukesh Kumar",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from DC retained squad (16/25, 4/8 OS, Rs 39.50Cr purse)."
+      },
+      "pace_allrounder": {
+        "incumbent": "Prithvi Shaw",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from DC retained squad (16/25, 4/8 OS, Rs 39.50Cr purse)."
+      },
+      "lead_pace": {
+        "incumbent": "Rishabh Pant",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from DC retained squad (16/25, 4/8 OS, Rs 39.50Cr purse)."
+      },
+      "powerplay_bowler": {
+        "incumbent": "Sameer Rizvi",
+        "slot_strength": "weak",
+        "priority": 5,
+        "verdict": "replace",
+        "reason": "Computed from DC retained squad (16/25, 4/8 OS, Rs 39.50Cr purse)."
+      },
+      "death_bowler": {
+        "incumbent": "Tripurana Vijay",
+        "slot_strength": "weak",
+        "priority": 5,
+        "verdict": "replace",
+        "reason": "Computed from DC retained squad (16/25, 4/8 OS, Rs 39.50Cr purse)."
+      },
+      "primary_spinner": {
+        "incumbent": "Tristan Stubbs",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from DC retained squad (16/25, 4/8 OS, Rs 39.50Cr purse)."
+      }
+    }
+  },
+  "MI": {
+    "team_code": "MI",
+    "remaining_purse_cr": 30.25,
+    "available_slots": 9,
+    "available_overseas_slots": 2,
+    "os_spinner_needed": true,
+    "left_right_balance": "needs_lhb_depth",
+    "slots": {
+      "opener_1": {
+        "incumbent": "Arshdeep Singh",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from MI retained squad (16/25, 6/8 OS, Rs 30.25Cr purse)."
+      },
+      "opener_2": {
+        "incumbent": "Ashwani Kumar",
+        "slot_strength": "weak",
+        "priority": 5,
+        "verdict": "replace",
+        "reason": "Computed from MI retained squad (16/25, 6/8 OS, Rs 30.25Cr purse)."
+      },
+      "no_3": {
+        "incumbent": "Corbin Bosch",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from MI retained squad (16/25, 6/8 OS, Rs 30.25Cr purse)."
+      },
+      "no_4": {
+        "incumbent": "Jasprit Bumrah",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from MI retained squad (16/25, 6/8 OS, Rs 30.25Cr purse)."
+      },
+      "no_5": {
+        "incumbent": "Mitchell Santner",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from MI retained squad (16/25, 6/8 OS, Rs 30.25Cr purse)."
+      },
+      "finisher": {
+        "incumbent": "Naman Dhir",
+        "slot_strength": "weak",
+        "priority": 5,
+        "verdict": "replace",
+        "reason": "Computed from MI retained squad (16/25, 6/8 OS, Rs 30.25Cr purse)."
+      },
+      "wicketkeeper": {
+        "incumbent": "Quinton de Kock",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from MI retained squad (16/25, 6/8 OS, Rs 30.25Cr purse)."
+      },
+      "captain_leadership": {
+        "incumbent": "Raghu Sharma",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from MI retained squad (16/25, 6/8 OS, Rs 30.25Cr purse)."
+      },
+      "spin_allrounder": {
+        "incumbent": "Raj Angad Bawa",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from MI retained squad (16/25, 6/8 OS, Rs 30.25Cr purse)."
+      },
+      "pace_allrounder": {
+        "incumbent": "Rohit Sharma",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from MI retained squad (16/25, 6/8 OS, Rs 30.25Cr purse)."
+      },
+      "lead_pace": {
+        "incumbent": "Ryan Rickelton",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from MI retained squad (16/25, 6/8 OS, Rs 30.25Cr purse)."
+      },
+      "powerplay_bowler": {
+        "incumbent": "Shardul Thakur",
+        "slot_strength": "weak",
+        "priority": 5,
+        "verdict": "replace",
+        "reason": "Computed from MI retained squad (16/25, 6/8 OS, Rs 30.25Cr purse)."
+      },
+      "death_bowler": {
+        "incumbent": "Sherfane Rutherford",
+        "slot_strength": "weak",
+        "priority": 5,
+        "verdict": "replace",
+        "reason": "Computed from MI retained squad (16/25, 6/8 OS, Rs 30.25Cr purse)."
+      },
+      "primary_spinner": {
+        "incumbent": "Suryakumar Yadav",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from MI retained squad (16/25, 6/8 OS, Rs 30.25Cr purse)."
+      }
+    }
+  },
+  "CSK": {
+    "team_code": "CSK",
+    "remaining_purse_cr": 28.05,
+    "available_slots": 6,
+    "available_overseas_slots": 2,
+    "os_spinner_needed": false,
+    "left_right_balance": "balanced",
+    "slots": {
+      "opener_1": {
+        "incumbent": "Akeal Hosein",
+        "slot_strength": "adequate",
+        "priority": 3,
+        "verdict": "add_depth",
+        "reason": "Computed from CSK retained squad (19/25, 6/8 OS, Rs 28.05Cr purse)."
+      },
+      "opener_2": {
+        "incumbent": "Anshul Kamboj",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from CSK retained squad (19/25, 6/8 OS, Rs 28.05Cr purse)."
+      },
+      "no_3": {
+        "incumbent": "Ayush Mhatre",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from CSK retained squad (19/25, 6/8 OS, Rs 28.05Cr purse)."
+      },
+      "no_4": {
+        "incumbent": "Dewald Brevis",
+        "slot_strength": "adequate",
+        "priority": 3,
+        "verdict": "add_depth",
+        "reason": "Computed from CSK retained squad (19/25, 6/8 OS, Rs 28.05Cr purse)."
+      },
+      "no_5": {
+        "incumbent": "Gurjapneet Singh",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from CSK retained squad (19/25, 6/8 OS, Rs 28.05Cr purse)."
+      },
+      "finisher": {
+        "incumbent": "Jack Edwards",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from CSK retained squad (19/25, 6/8 OS, Rs 28.05Cr purse)."
+      },
+      "wicketkeeper": {
+        "incumbent": "Jamie Overton",
+        "slot_strength": "adequate",
+        "priority": 3,
+        "verdict": "add_depth",
+        "reason": "Computed from CSK retained squad (19/25, 6/8 OS, Rs 28.05Cr purse)."
+      },
+      "captain_leadership": {
+        "incumbent": "Kartik Sharma",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from CSK retained squad (19/25, 6/8 OS, Rs 28.05Cr purse)."
+      },
+      "spin_allrounder": {
+        "incumbent": "Liam Livingstone",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from CSK retained squad (19/25, 6/8 OS, Rs 28.05Cr purse)."
+      },
+      "pace_allrounder": {
+        "incumbent": "Mukesh Choudhary",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from CSK retained squad (19/25, 6/8 OS, Rs 28.05Cr purse)."
+      },
+      "lead_pace": {
+        "incumbent": "Noor Ahmad",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from CSK retained squad (19/25, 6/8 OS, Rs 28.05Cr purse)."
+      },
+      "powerplay_bowler": {
+        "incumbent": "Rahul Chahar",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from CSK retained squad (19/25, 6/8 OS, Rs 28.05Cr purse)."
+      },
+      "death_bowler": {
+        "incumbent": "Ramakrishna Ghosh",
+        "slot_strength": "adequate",
+        "priority": 3,
+        "verdict": "add_depth",
+        "reason": "Computed from CSK retained squad (19/25, 6/8 OS, Rs 28.05Cr purse)."
+      },
+      "primary_spinner": {
+        "incumbent": "Ruturaj Gaikwad",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from CSK retained squad (19/25, 6/8 OS, Rs 28.05Cr purse)."
+      }
+    }
+  },
+  "RR": {
+    "team_code": "RR",
+    "remaining_purse_cr": 27.05,
+    "available_slots": 6,
+    "available_overseas_slots": 3,
+    "os_spinner_needed": false,
+    "left_right_balance": "balanced",
+    "slots": {
+      "opener_1": {
+        "incumbent": "Aman Rao Perala",
+        "slot_strength": "adequate",
+        "priority": 3,
+        "verdict": "add_depth",
+        "reason": "Computed from RR retained squad (19/25, 5/8 OS, Rs 27.05Cr purse)."
+      },
+      "opener_2": {
+        "incumbent": "Brijesh Sharma",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from RR retained squad (19/25, 5/8 OS, Rs 27.05Cr purse)."
+      },
+      "no_3": {
+        "incumbent": "Dasun Shanaka",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from RR retained squad (19/25, 5/8 OS, Rs 27.05Cr purse)."
+      },
+      "no_4": {
+        "incumbent": "Dhruv Jurel",
+        "slot_strength": "adequate",
+        "priority": 3,
+        "verdict": "add_depth",
+        "reason": "Computed from RR retained squad (19/25, 5/8 OS, Rs 27.05Cr purse)."
+      },
+      "no_5": {
+        "incumbent": "Donovan Ferreira",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from RR retained squad (19/25, 5/8 OS, Rs 27.05Cr purse)."
+      },
+      "finisher": {
+        "incumbent": "Jofra Archer",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from RR retained squad (19/25, 5/8 OS, Rs 27.05Cr purse)."
+      },
+      "wicketkeeper": {
+        "incumbent": "Lhuan-dre Pretorius",
+        "slot_strength": "adequate",
+        "priority": 3,
+        "verdict": "add_depth",
+        "reason": "Computed from RR retained squad (19/25, 5/8 OS, Rs 27.05Cr purse)."
+      },
+      "captain_leadership": {
+        "incumbent": "Manimaran Siddharth",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from RR retained squad (19/25, 5/8 OS, Rs 27.05Cr purse)."
+      },
+      "spin_allrounder": {
+        "incumbent": "Mohammed Shami",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from RR retained squad (19/25, 5/8 OS, Rs 27.05Cr purse)."
+      },
+      "pace_allrounder": {
+        "incumbent": "Nandre Burger",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from RR retained squad (19/25, 5/8 OS, Rs 27.05Cr purse)."
+      },
+      "lead_pace": {
+        "incumbent": "Ravi Bishnoi",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from RR retained squad (19/25, 5/8 OS, Rs 27.05Cr purse)."
+      },
+      "powerplay_bowler": {
+        "incumbent": "Ravindra Jadeja",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from RR retained squad (19/25, 5/8 OS, Rs 27.05Cr purse)."
+      },
+      "death_bowler": {
+        "incumbent": "Riyan Parag",
+        "slot_strength": "adequate",
+        "priority": 3,
+        "verdict": "add_depth",
+        "reason": "Computed from RR retained squad (19/25, 5/8 OS, Rs 27.05Cr purse)."
+      },
+      "primary_spinner": {
+        "incumbent": "Sandeep Sharma",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from RR retained squad (19/25, 5/8 OS, Rs 27.05Cr purse)."
+      }
+    }
+  },
+  "PBKS": {
+    "team_code": "PBKS",
+    "remaining_purse_cr": 18.6,
+    "available_slots": 6,
+    "available_overseas_slots": 2,
+    "os_spinner_needed": false,
+    "left_right_balance": "balanced",
+    "slots": {
+      "opener_1": {
+        "incumbent": "Azmatullah Omarzai",
+        "slot_strength": "adequate",
+        "priority": 3,
+        "verdict": "add_depth",
+        "reason": "Computed from PBKS retained squad (19/25, 6/8 OS, Rs 18.60Cr purse)."
+      },
+      "opener_2": {
+        "incumbent": "Ben Dwarshuis",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from PBKS retained squad (19/25, 6/8 OS, Rs 18.60Cr purse)."
+      },
+      "no_3": {
+        "incumbent": "Cooper Connolly",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from PBKS retained squad (19/25, 6/8 OS, Rs 18.60Cr purse)."
+      },
+      "no_4": {
+        "incumbent": "Hardik Pandya",
+        "slot_strength": "adequate",
+        "priority": 3,
+        "verdict": "add_depth",
+        "reason": "Computed from PBKS retained squad (19/25, 6/8 OS, Rs 18.60Cr purse)."
+      },
+      "no_5": {
+        "incumbent": "Harnoor Pannu",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from PBKS retained squad (19/25, 6/8 OS, Rs 18.60Cr purse)."
+      },
+      "finisher": {
+        "incumbent": "Harpreet Brar",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from PBKS retained squad (19/25, 6/8 OS, Rs 18.60Cr purse)."
+      },
+      "wicketkeeper": {
+        "incumbent": "Marco Jansen",
+        "slot_strength": "adequate",
+        "priority": 3,
+        "verdict": "add_depth",
+        "reason": "Computed from PBKS retained squad (19/25, 6/8 OS, Rs 18.60Cr purse)."
+      },
+      "captain_leadership": {
+        "incumbent": "Marcus Stoinis",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from PBKS retained squad (19/25, 6/8 OS, Rs 18.60Cr purse)."
+      },
+      "spin_allrounder": {
+        "incumbent": "Musheer Khan",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from PBKS retained squad (19/25, 6/8 OS, Rs 18.60Cr purse)."
+      },
+      "pace_allrounder": {
+        "incumbent": "Prabhsimran Singh",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from PBKS retained squad (19/25, 6/8 OS, Rs 18.60Cr purse)."
+      },
+      "lead_pace": {
+        "incumbent": "Priyansh Arya",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from PBKS retained squad (19/25, 6/8 OS, Rs 18.60Cr purse)."
+      },
+      "powerplay_bowler": {
+        "incumbent": "Shashank Singh",
+        "slot_strength": "adequate",
+        "priority": 2,
+        "verdict": "filled",
+        "reason": "Computed from PBKS retained squad (19/25, 6/8 OS, Rs 18.60Cr purse)."
+      },
+      "death_bowler": {
+        "incumbent": "Shreyas Iyer",
+        "slot_strength": "adequate",
+        "priority": 3,
+        "verdict": "add_depth",
+        "reason": "Computed from PBKS retained squad (19/25, 6/8 OS, Rs 18.60Cr purse)."
+      },
+      "primary_spinner": {
+        "incumbent": "Suryansh Shedge",
+        "slot_strength": "adequate",
+        "priority": 4,
+        "verdict": "add_depth",
+        "reason": "Computed from PBKS retained squad (19/25, 6/8 OS, Rs 18.60Cr purse)."
+      }
+    }
+  },
+  "RCB": {
+    "team_code": "RCB",
+    "remaining_purse_cr": 14.15,
+    "available_slots": 5,
+    "available_overseas_slots": 1,
+    "os_spinner_needed": false,
+    "left_right_balance": "balanced",
+    "slots": {
+      "opener_1": {
+        "incumbent": "Abhinandan Singh",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from RCB retained squad (20/25, 7/8 OS, Rs 14.15Cr purse)."
+      },
+      "opener_2": {
+        "incumbent": "Bhuvneshwar Kumar",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from RCB retained squad (20/25, 7/8 OS, Rs 14.15Cr purse)."
+      },
+      "no_3": {
+        "incumbent": "Devdutt Padikkal",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from RCB retained squad (20/25, 7/8 OS, Rs 14.15Cr purse)."
+      },
+      "no_4": {
+        "incumbent": "Jacob Duffy",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from RCB retained squad (20/25, 7/8 OS, Rs 14.15Cr purse)."
+      },
+      "no_5": {
+        "incumbent": "Jitesh Sharma",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from RCB retained squad (20/25, 7/8 OS, Rs 14.15Cr purse)."
+      },
+      "finisher": {
+        "incumbent": "Jordan Cox",
+        "slot_strength": "strong",
+        "priority": 2,
+        "verdict": "add_depth",
+        "reason": "Computed from RCB retained squad (20/25, 7/8 OS, Rs 14.15Cr purse)."
+      },
+      "wicketkeeper": {
+        "incumbent": "Josh Hazlewood",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from RCB retained squad (20/25, 7/8 OS, Rs 14.15Cr purse)."
+      },
+      "captain_leadership": {
+        "incumbent": "Kanishk Chouhan",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from RCB retained squad (20/25, 7/8 OS, Rs 14.15Cr purse)."
+      },
+      "spin_allrounder": {
+        "incumbent": "Krunal Pandya",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from RCB retained squad (20/25, 7/8 OS, Rs 14.15Cr purse)."
+      },
+      "pace_allrounder": {
+        "incumbent": "Nuwan Thushara",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from RCB retained squad (20/25, 7/8 OS, Rs 14.15Cr purse)."
+      },
+      "lead_pace": {
+        "incumbent": "Phil Salt",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from RCB retained squad (20/25, 7/8 OS, Rs 14.15Cr purse)."
+      },
+      "powerplay_bowler": {
+        "incumbent": "Rajat Patidar",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from RCB retained squad (20/25, 7/8 OS, Rs 14.15Cr purse)."
+      },
+      "death_bowler": {
+        "incumbent": "Rasikh Dar",
+        "slot_strength": "strong",
+        "priority": 2,
+        "verdict": "add_depth",
+        "reason": "Computed from RCB retained squad (20/25, 7/8 OS, Rs 14.15Cr purse)."
+      },
+      "primary_spinner": {
+        "incumbent": "Romario Shepherd",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from RCB retained squad (20/25, 7/8 OS, Rs 14.15Cr purse)."
+      }
+    }
+  },
+  "GT": {
+    "team_code": "GT",
+    "remaining_purse_cr": 8.75,
+    "available_slots": 3,
+    "available_overseas_slots": 2,
+    "os_spinner_needed": false,
+    "left_right_balance": "balanced",
+    "slots": {
+      "opener_1": {
+        "incumbent": "Anuj Rawat",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from GT retained squad (22/25, 6/8 OS, Rs 8.75Cr purse)."
+      },
+      "opener_2": {
+        "incumbent": "Ashok Sharma",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from GT retained squad (22/25, 6/8 OS, Rs 8.75Cr purse)."
+      },
+      "no_3": {
+        "incumbent": "Glenn Phillips",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from GT retained squad (22/25, 6/8 OS, Rs 8.75Cr purse)."
+      },
+      "no_4": {
+        "incumbent": "Gurnoor Singh Brar",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from GT retained squad (22/25, 6/8 OS, Rs 8.75Cr purse)."
+      },
+      "no_5": {
+        "incumbent": "Harshal Patel",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from GT retained squad (22/25, 6/8 OS, Rs 8.75Cr purse)."
+      },
+      "finisher": {
+        "incumbent": "Jason Holder",
+        "slot_strength": "strong",
+        "priority": 2,
+        "verdict": "add_depth",
+        "reason": "Computed from GT retained squad (22/25, 6/8 OS, Rs 8.75Cr purse)."
+      },
+      "wicketkeeper": {
+        "incumbent": "Jayant Yadav",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from GT retained squad (22/25, 6/8 OS, Rs 8.75Cr purse)."
+      },
+      "captain_leadership": {
+        "incumbent": "Jos Buttler",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from GT retained squad (22/25, 6/8 OS, Rs 8.75Cr purse)."
+      },
+      "spin_allrounder": {
+        "incumbent": "Kagiso Rabada",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from GT retained squad (22/25, 6/8 OS, Rs 8.75Cr purse)."
+      },
+      "pace_allrounder": {
+        "incumbent": "Kumar Kushagra",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from GT retained squad (22/25, 6/8 OS, Rs 8.75Cr purse)."
+      },
+      "lead_pace": {
+        "incumbent": "Manav Suthar",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from GT retained squad (22/25, 6/8 OS, Rs 8.75Cr purse)."
+      },
+      "powerplay_bowler": {
+        "incumbent": "Mohammad Siraj",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from GT retained squad (22/25, 6/8 OS, Rs 8.75Cr purse)."
+      },
+      "death_bowler": {
+        "incumbent": "Mohd. Arshad Khan",
+        "slot_strength": "strong",
+        "priority": 2,
+        "verdict": "add_depth",
+        "reason": "Computed from GT retained squad (22/25, 6/8 OS, Rs 8.75Cr purse)."
+      },
+      "primary_spinner": {
+        "incumbent": "Nishant Sindhu",
+        "slot_strength": "strong",
+        "priority": 1,
+        "verdict": "filled",
+        "reason": "Computed from GT retained squad (22/25, 6/8 OS, Rs 8.75Cr purse)."
+      }
+    }
+  }
+}

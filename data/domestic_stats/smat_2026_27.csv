@@ -1,0 +1,42 @@
+player_id,date,competition,team,opposition,venue,phase,runs,balls,dismissals,overs,runs_conceded,wickets,role,batting_pos
+Atharva Taide,2026-11-28,SMAT,Vidarbha,Andhra,Wankhede,powerplay,68,41,1,0,0,0,BATTER,1
+Atharva Taide,2026-11-25,SMAT,Vidarbha,Mumbai,Wankhede,powerplay,74,46,1,0,0,0,BATTER,1
+Atharva Taide,2026-11-22,SMAT,Vidarbha,Delhi,Chinnaswamy,middle,62,39,1,0,0,0,BATTER,1
+Atharva Taide,2026-11-19,SMAT,Vidarbha,Kerala,Chepauk,powerplay,59,38,0,0,0,0,BATTER,1
+Atharva Taide,2026-11-16,SMAT,Vidarbha,Karnataka,Chinnaswamy,powerplay,81,49,1,0,0,0,BATTER,1
+Atharva Taide,2026-11-13,SMAT,Vidarbha,Baroda,Kotla,middle,55,36,1,0,0,0,BATTER,1
+Atharva Taide,2026-11-10,SMAT,Vidarbha,Punjab,Mohali,powerplay,48,31,1,0,0,0,BATTER,1
+Atharva Taide,2026-11-07,SMAT,Vidarbha,Tamil Nadu,Chepauk,powerplay,46,32,1,0,0,0,BATTER,1
+Atharva Taide,2026-11-04,SMAT,Vidarbha,Bengal,Eden Gardens,powerplay,44,29,1,0,0,0,BATTER,1
+Mohammed Azharuddeen,2026-11-27,SMAT,Kerala,Baroda,Wankhede,middle,66,36,1,0,0,0,WICKETKEEPER,3
+Mohammed Azharuddeen,2026-11-24,SMAT,Kerala,Delhi,Kotla,powerplay,58,33,1,0,0,0,WICKETKEEPER,2
+Mohammed Azharuddeen,2026-11-21,SMAT,Kerala,Mumbai,Wankhede,middle,72,40,0,0,0,0,WICKETKEEPER,3
+Mohammed Azharuddeen,2026-11-18,SMAT,Kerala,Andhra,Chepauk,middle,54,31,1,0,0,0,WICKETKEEPER,3
+Mohammed Azharuddeen,2026-11-15,SMAT,Kerala,Karnataka,Chinnaswamy,death,49,25,1,0,0,0,WICKETKEEPER,4
+Mohammed Azharuddeen,2026-11-12,SMAT,Kerala,Punjab,Mohali,middle,61,35,1,0,0,0,WICKETKEEPER,3
+Mohammed Azharuddeen,2026-11-09,SMAT,Kerala,Bengal,Eden Gardens,middle,45,27,1,0,0,0,WICKETKEEPER,3
+Mohammed Azharuddeen,2026-11-06,SMAT,Kerala,Vidarbha,Kotla,middle,43,26,1,0,0,0,WICKETKEEPER,3
+Yash Dhull,2026-11-26,SMAT,Delhi,Baroda,Kotla,middle,64,34,1,0,0,0,BATTER,3
+Yash Dhull,2026-11-23,SMAT,Delhi,Mumbai,Wankhede,middle,58,31,1,0,0,0,BATTER,3
+Yash Dhull,2026-11-20,SMAT,Delhi,Kerala,Chepauk,middle,52,29,0,0,0,0,BATTER,3
+Yash Dhull,2026-11-17,SMAT,Delhi,Andhra,Kotla,powerplay,49,27,1,0,0,0,BATTER,3
+Yash Dhull,2026-11-14,SMAT,Delhi,Karnataka,Chinnaswamy,middle,61,33,1,0,0,0,BATTER,3
+Yash Dhull,2026-11-11,SMAT,Delhi,Punjab,Mohali,middle,55,30,1,0,0,0,BATTER,3
+Yash Dhull,2026-11-08,SMAT,Delhi,Bengal,Eden Gardens,middle,56,31,1,0,0,0,BATTER,3
+Yash Dhull,2026-11-05,SMAT,Delhi,Vidarbha,Kotla,middle,52,28,1,0,0,0,BATTER,3
+Satyanarayana Raju,2026-11-28,SMAT,Andhra,Baroda,Wankhede,death,0,0,0,4,29,3,BOWLER,9
+Satyanarayana Raju,2026-11-25,SMAT,Andhra,Kerala,Chepauk,death,0,0,0,4,26,3,BOWLER,9
+Satyanarayana Raju,2026-11-22,SMAT,Andhra,Mumbai,Wankhede,powerplay,0,0,0,4,31,2,BOWLER,9
+Satyanarayana Raju,2026-11-19,SMAT,Andhra,Delhi,Kotla,death,0,0,0,4,24,4,BOWLER,9
+Satyanarayana Raju,2026-11-16,SMAT,Andhra,Karnataka,Chinnaswamy,death,0,0,0,4,33,2,BOWLER,9
+Satyanarayana Raju,2026-11-13,SMAT,Andhra,Punjab,Mohali,death,0,0,0,4,28,3,BOWLER,9
+Satyanarayana Raju,2026-11-10,SMAT,Andhra,Bengal,Eden Gardens,death,0,0,0,4,30,3,BOWLER,9
+Satyanarayana Raju,2026-11-07,SMAT,Andhra,Vidarbha,Kotla,death,0,0,0,4,27,3,BOWLER,9
+Raj Limbani,2026-11-27,SMAT,Baroda,Andhra,Wankhede,death,0,0,0,4,30,2,BOWLER,9
+Raj Limbani,2026-11-24,SMAT,Baroda,Delhi,Kotla,death,0,0,0,4,29,2,BOWLER,9
+Raj Limbani,2026-11-21,SMAT,Baroda,Mumbai,Wankhede,death,0,0,0,4,32,2,BOWLER,9
+Raj Limbani,2026-11-18,SMAT,Baroda,Kerala,Chepauk,death,0,0,0,4,27,2,BOWLER,9
+Raj Limbani,2026-11-15,SMAT,Baroda,Karnataka,Chinnaswamy,death,0,0,0,4,31,1,BOWLER,9
+Raj Limbani,2026-11-12,SMAT,Baroda,Punjab,Mohali,death,0,0,0,4,28,2,BOWLER,9
+Raj Limbani,2026-11-09,SMAT,Baroda,Bengal,Eden Gardens,death,0,0,0,4,29,2,BOWLER,9
+Raj Limbani,2026-11-06,SMAT,Baroda,Vidarbha,Kotla,death,0,0,0,4,30,2,BOWLER,9

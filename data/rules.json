@@ -1,0 +1,41 @@
+{
+  "season": 2027,
+  "auction_type": "mini",
+  "auction_date": "2026-12-16",
+  "auction_venue": "Goa",
+  "purse_cap_cr": 130.0,
+  "total_remaining_purse_cr": 295.6,
+  "total_spent_cr": 1004.4,
+  "squad_min": 18,
+  "squad_max": 25,
+  "overseas_max": 8,
+  "rtm_enabled": false,
+  "overseas_salary_cap": {
+    "enabled": true,
+    "max_player_payout_cr": 18.0,
+    "full_bid_deducted_from_purse": true,
+    "note": "2025-27 mini-auction rule: overseas player payout capped at Rs 18 Cr; full winning bid deducted from team purse."
+  },
+  "bid_increments_lakhs": [
+    {
+      "min_lakhs": 30,
+      "max_lakhs": 100,
+      "increment_lakhs": 5
+    },
+    {
+      "min_lakhs": 100,
+      "max_lakhs": 200,
+      "increment_lakhs": 10
+    },
+    {
+      "min_lakhs": 200,
+      "max_lakhs": 500,
+      "increment_lakhs": 20
+    },
+    {
+      "min_lakhs": 500,
+      "max_lakhs": null,
+      "increment_lakhs": 25
+    }
+  ]
+}

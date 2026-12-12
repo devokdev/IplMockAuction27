@@ -1,0 +1,1976 @@
+{
+  "Bevon Jacobs": {
+    "hype": 0.846,
+    "fair_price_cr": 18.78,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Daryl Mitchell": {
+    "hype": 0.74,
+    "fair_price_cr": 13.43,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Jake Fraser-McGurk": {
+    "hype": 0.846,
+    "fair_price_cr": 18.78,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Karun Nair": {
+    "hype": 0.676,
+    "fair_price_cr": 4.23,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Pathum Nissanka": {
+    "hype": 0.732,
+    "fair_price_cr": 4.92,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Shimron Hetmyer": {
+    "hype": 0.78,
+    "fair_price_cr": 16.27,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Sineth Jayawardena": {
+    "hype": 0.776,
+    "fair_price_cr": 5.49,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Ben Stokes": {
+    "hype": 0.74,
+    "fair_price_cr": 13.43,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Deepak Hooda": {
+    "hype": 0.668,
+    "fair_price_cr": 4.12,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Dian Forrester": {
+    "hype": 0.732,
+    "fair_price_cr": 4.92,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Duan Jansen": {
+    "hype": 0.732,
+    "fair_price_cr": 6.56,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Nathan Smith": {
+    "hype": 0.732,
+    "fair_price_cr": 6.56,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Rachin Ravindra": {
+    "hype": 0.82,
+    "fair_price_cr": 17.81,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Shamar Springer": {
+    "hype": 0.708,
+    "fair_price_cr": 4.61,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Wanindu Hasaranga": {
+    "hype": 0.82,
+    "fair_price_cr": 17.81,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Connor Esterhuizen": {
+    "hype": 0.76,
+    "fair_price_cr": 5.3,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Kusal Mendis": {
+    "hype": 0.692,
+    "fair_price_cr": 5.88,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Rahul Tripathi": {
+    "hype": 0.676,
+    "fair_price_cr": 4.23,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Shai Hope": {
+    "hype": 0.74,
+    "fair_price_cr": 13.43,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Akash Deep": {
+    "hype": 0.716,
+    "fair_price_cr": 6.28,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Anrich Nortje": {
+    "hype": 0.764,
+    "fair_price_cr": 15.71,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Avesh Khan": {
+    "hype": 0.78,
+    "fair_price_cr": 16.27,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Deepak Chahar": {
+    "hype": 0.764,
+    "fair_price_cr": 15.71,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Jaydev Unadkat": {
+    "hype": 0.7,
+    "fair_price_cr": 6.03,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Matheesha Pathirana": {
+    "hype": 0.87,
+    "fair_price_cr": 19.77,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Trent Boult": {
+    "hype": 0.764,
+    "fair_price_cr": 15.71,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Tushar Deshpande": {
+    "hype": 0.716,
+    "fair_price_cr": 6.28,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Allah Mohammad Ghazanfar": {
+    "hype": 0.856,
+    "fair_price_cr": 14.39,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Arab Gul": {
+    "hype": 0.776,
+    "fair_price_cr": 5.49,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Maheesh Theekshana": {
+    "hype": 0.732,
+    "fair_price_cr": 6.56,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Mujeeb Ur Rahman": {
+    "hype": 0.796,
+    "fair_price_cr": 16.88,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Himmat Singh": {
+    "hype": 0.548,
+    "fair_price_cr": 1.19,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Mahipal Lomror": {
+    "hype": 0.588,
+    "fair_price_cr": 1.76,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Nitish Rana": {
+    "hype": 0.531,
+    "fair_price_cr": 1.93,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Pukhraj Mann": {
+    "hype": 0.604,
+    "fair_price_cr": 1.38,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Sahil Parakh": {
+    "hype": 0.668,
+    "fair_price_cr": 1.64,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Shahrukh Khan": {
+    "hype": 0.548,
+    "fair_price_cr": 1.19,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Uday Saharan": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Yash Dhull": {
+    "hype": 0.758,
+    "fair_price_cr": 3.5,
+    "buzz_modifier": 0.08,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Khilan Patel": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Krish Bhagat": {
+    "hype": 0.668,
+    "fair_price_cr": 1.64,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "M Hemanth Reddy": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Manvanth Kumar": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Nehal Wadhera": {
+    "hype": 0.588,
+    "fair_price_cr": 1.32,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Prashant Veer": {
+    "hype": 0.668,
+    "fair_price_cr": 1.64,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Sukhdeep Singh Bajwa": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Vikalp Tiwari": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Abishek Porel": {
+    "hype": 0.65,
+    "fair_price_cr": 2.08,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Bipin Saurabh": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Mohammed Azharuddeen": {
+    "hype": 0.684,
+    "fair_price_cr": 3.5,
+    "buzz_modifier": 0.08,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Ravi Singh": {
+    "hype": 0.628,
+    "fair_price_cr": 1.47,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "SDNV Prasad": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Siddharth Joon": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Tejasvi Dahiya": {
+    "hype": 0.65,
+    "fair_price_cr": 1.56,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Yash Dalal": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Abhilash Shetty": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Mohammed Izhar": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Money Grewal": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Naman Tiwari": {
+    "hype": 0.668,
+    "fair_price_cr": 1.64,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Onkar Tarmale": {
+    "hype": 0.65,
+    "fair_price_cr": 1.56,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Pratyush Kumar": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Raj Limbani": {
+    "hype": 0.765,
+    "fair_price_cr": 3.5,
+    "buzz_modifier": 0.08,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Satyanarayana Raju": {
+    "hype": 0.735,
+    "fair_price_cr": 3.5,
+    "buzz_modifier": 0.08,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Badal Rawat": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Bailapudi Yeswanth": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Gurdeep Singh Sodhi": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Kartik Chadha": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Kumar Kartikeya": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Mayank Markande": {
+    "hype": 0.588,
+    "fair_price_cr": 1.32,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Satvik Deswal": {
+    "hype": 0.668,
+    "fair_price_cr": 1.64,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Shivam Shukla": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Dan Lawrence": {
+    "hype": 0.796,
+    "fair_price_cr": 16.88,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "James Coles": {
+    "hype": 0.776,
+    "fair_price_cr": 5.49,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Keemo Paul": {
+    "hype": 0.764,
+    "fair_price_cr": 10.7,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Michael Bracewell": {
+    "hype": 0.74,
+    "fair_price_cr": 13.43,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Nikhil Chaudhary": {
+    "hype": 0.692,
+    "fair_price_cr": 5.88,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Tom Curran": {
+    "hype": 0.756,
+    "fair_price_cr": 15.37,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Wiaan Mulder": {
+    "hype": 0.796,
+    "fair_price_cr": 16.88,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Will Sutherland": {
+    "hype": 0.708,
+    "fair_price_cr": 4.61,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Kuldeep Sen": {
+    "hype": 0.692,
+    "fair_price_cr": 4.41,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Mahli Beardman": {
+    "hype": 0.864,
+    "fair_price_cr": 19.52,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Riley Meredith": {
+    "hype": 0.724,
+    "fair_price_cr": 9.63,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Shamar Joseph": {
+    "hype": 0.708,
+    "fair_price_cr": 4.61,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Shivam Mavi": {
+    "hype": 0.732,
+    "fair_price_cr": 4.92,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Sonny Baker": {
+    "hype": 0.846,
+    "fair_price_cr": 18.78,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Spencer Johnson": {
+    "hype": 0.78,
+    "fair_price_cr": 16.27,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Umran Malik": {
+    "hype": 0.732,
+    "fair_price_cr": 4.92,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Aaryavir Sehwag": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Abhinav Manohar": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Ashwin Hebbar": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Atharva Taide": {
+    "hype": 0.729,
+    "fair_price_cr": 3.5,
+    "buzz_modifier": 0.08,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Balasubramaniam Sachin": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Kodimela Himateja": {
+    "hype": 0.604,
+    "fair_price_cr": 1.38,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Shikhar Mohan": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Vihaan Malhotra": {
+    "hype": 0.668,
+    "fair_price_cr": 1.64,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Emanjot Singh Chahal": {
+    "hype": 0.668,
+    "fair_price_cr": 1.64,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Karan Lal": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Mangesh Yadav": {
+    "hype": 0.65,
+    "fair_price_cr": 1.56,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Md Kounain Quraishi": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Nachiket Bhute": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Samant Jakhar": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Sanvir Singh": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Yudhvir Singh": {
+    "hype": 0.588,
+    "fair_price_cr": 1.32,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Andries Gous": {
+    "hype": 0.564,
+    "fair_price_cr": 2.07,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Aryan Juyal": {
+    "hype": 0.604,
+    "fair_price_cr": 1.38,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Harvansh Pangalia": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Harvik Desai": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Kunal Chandela": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Kunal Singh Rathore": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Robin Minz": {
+    "hype": 0.65,
+    "fair_price_cr": 1.56,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Ruchit Ahir": {
+    "hype": 0.588,
+    "fair_price_cr": 1.32,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Chetan Sakariya": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Harsh Raj": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Ishant Sharma": {
+    "hype": 0.531,
+    "fair_price_cr": 1.93,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "M Nidheesh": {
+    "hype": 0.507,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Rishabh Rajput": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Safvan Patel": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Simarjeet Singh": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Vivek Shelar": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Amit Kumar": {
+    "hype": 0.65,
+    "fair_price_cr": 1.56,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Jhathavedh Subramanyan": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Karthik B Nair": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Mohit Rathee": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Rahul Bhutra": {
+    "hype": 0.604,
+    "fair_price_cr": 1.38,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Rohan Bhutra": {
+    "hype": 0.604,
+    "fair_price_cr": 1.38,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Vignesh Puthur": {
+    "hype": 0.588,
+    "fair_price_cr": 1.32,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Vishal Nishad": {
+    "hype": 0.668,
+    "fair_price_cr": 1.64,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Daniel Sams": {
+    "hype": 0.708,
+    "fair_price_cr": 9.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "David Wiese": {
+    "hype": 0.708,
+    "fair_price_cr": 9.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Matthew Forde": {
+    "hype": 0.782,
+    "fair_price_cr": 9.29,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Mohammad Nabi": {
+    "hype": 0.676,
+    "fair_price_cr": 5.64,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Nqobani Mokoena": {
+    "hype": 0.776,
+    "fair_price_cr": 5.49,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Roston Chase": {
+    "hype": 0.652,
+    "fair_price_cr": 3.95,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Adam Milne": {
+    "hype": 0.764,
+    "fair_price_cr": 15.71,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Blessing Muzarabani": {
+    "hype": 0.692,
+    "fair_price_cr": 4.41,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Dilshan Madushanka": {
+    "hype": 0.732,
+    "fair_price_cr": 4.92,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Fazalhaq Farooqi": {
+    "hype": 0.796,
+    "fair_price_cr": 16.88,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Gerald Coetzee": {
+    "hype": 0.82,
+    "fair_price_cr": 17.81,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Ottneil Baartman": {
+    "hype": 0.676,
+    "fair_price_cr": 5.64,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Umesh Yadav": {
+    "hype": 0.676,
+    "fair_price_cr": 5.64,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Will O'Rourke": {
+    "hype": 0.824,
+    "fair_price_cr": 17.97,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Ajay Mandal": {
+    "hype": 0.548,
+    "fair_price_cr": 1.19,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Aman Mokhade": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Ankit Kumar": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Anmolpreet Singh": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Jay Jain": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Manan Vohra": {
+    "hype": 0.507,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Paul Walter": {
+    "hype": 0.524,
+    "fair_price_cr": 1.91,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Rahul Kumar": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Arjun Rajput": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Ayush Vartak": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Deepesh Devendran": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Kartik Yadav": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Mohit Ulva": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "R S Ambrish": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Tripuresh Singh": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Varun Bisht": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Abhishek Pathak": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Aditya Raval": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Ashish Siwach": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Athish SR": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Dinesh Bana": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Hardik Tamore": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Rituraj Sharma": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Tushar Raheja": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Jakeem Pollard": {
+    "hype": 0.644,
+    "fair_price_cr": 2.04,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "KM Asif": {
+    "hype": 0.507,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Kuldip Yadav": {
+    "hype": 0.548,
+    "fair_price_cr": 1.19,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Navpreet Singh": {
+    "hype": 0.604,
+    "fair_price_cr": 1.38,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Pranav Ragavendra": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Sahil Bhaskar": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Sayan Ghosh": {
+    "hype": 0.507,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Tom Balkin": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Aniket Rahal": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Jassinder Singh": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Jikku Bright": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Jishan Adil": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Khairullah Nikmal": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Mayur Patel": {
+    "hype": 0.604,
+    "fair_price_cr": 1.38,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Ramesh Kumar": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Tejpreet Singh": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Chris Green": {
+    "hype": 0.652,
+    "fair_price_cr": 3.95,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Dunith Wellalage": {
+    "hype": 0.782,
+    "fair_price_cr": 7.43,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Eathan Bosch": {
+    "hype": 0.708,
+    "fair_price_cr": 4.61,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Jason Smith": {
+    "hype": 0.668,
+    "fair_price_cr": 4.12,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Zak Foulkes": {
+    "hype": 0.806,
+    "fair_price_cr": 8.59,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Billy Stanlake": {
+    "hype": 0.692,
+    "fair_price_cr": 7.35,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Dushmantha Chameera": {
+    "hype": 0.7,
+    "fair_price_cr": 6.03,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Kwena Maphaka": {
+    "hype": 0.8,
+    "fair_price_cr": 5.83,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Lizaad Williams": {
+    "hype": 0.652,
+    "fair_price_cr": 3.95,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Matthew Fisher": {
+    "hype": 0.732,
+    "fair_price_cr": 6.56,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Aarya Desai": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Adarsh Singh": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Danish Malewar": {
+    "hype": 0.65,
+    "fair_price_cr": 1.56,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Parth Choudhary": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Rohan Kunnummal": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Sachin Yadav": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Salman Nizar": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Yajas Sharma": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Aman Bhadoriya": {
+    "hype": 0.604,
+    "fair_price_cr": 1.38,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Arjun Azad": {
+    "hype": 0.604,
+    "fair_price_cr": 1.38,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Aryaman Singh": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Maxwell Swaminathan": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Pugazhendi Akash": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Ritik Tada": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Sunny Sandhu": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Yash Kadam": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Anshuman Hooda": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Arbind Rai": {
+    "hype": 0.604,
+    "fair_price_cr": 1.38,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Atif Mushtaq": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Ishant Bhardwaj": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "JJ Basson": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Rakshan Readdi": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Vidwath Kaverappa": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Vijay Kumar": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Blair Tickner": {
+    "hype": 0.676,
+    "fair_price_cr": 5.64,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Jayden Seales": {
+    "hype": 0.792,
+    "fair_price_cr": 11.49,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Matthew Potts": {
+    "hype": 0.708,
+    "fair_price_cr": 4.61,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Reece Topley": {
+    "hype": 0.652,
+    "fair_price_cr": 3.95,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Richard Gleeson": {
+    "hype": 0.732,
+    "fair_price_cr": 9.86,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Anirudh Singh": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Anmol Sharma": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Matthew de Villiers": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Musaif Ajaz": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Rahul Raj Namala": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Atharva Ankolekar": {
+    "hype": 0.588,
+    "fair_price_cr": 1.32,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Daksh Kamra": {
+    "hype": 0.65,
+    "fair_price_cr": 1.56,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Dev Lakra": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Eden Apple Tom": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Jordan Thompson": {
+    "hype": 0.524,
+    "fair_price_cr": 1.91,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Madhav Singh Pathania": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Sairaj Patil": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Swapnil Singh": {
+    "hype": 0.531,
+    "fair_price_cr": 1.16,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Divansh Rawat": {
+    "hype": 0.644,
+    "fair_price_cr": 2.55,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Ganesh Suthar": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Jitender Rana": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Lalit Yadav": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Manit Jasrotia": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Parush Mandal": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Dheeraj Kumar": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "S Sooraj Varma": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Shubham Khajuria": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Sumeir Zaveri": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Yash Bhatia": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Aman Khan": {
+    "hype": 0.548,
+    "fair_price_cr": 1.19,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Atit Sheth": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Chiragvir Dhindsa": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Hrithik Shokeen": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Mayank Rawat": {
+    "hype": 0.588,
+    "fair_price_cr": 1.32,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Praveen Dubey": {
+    "hype": 0.531,
+    "fair_price_cr": 1.16,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Tanush Kotian": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Yuvraj Chaudhary": {
+    "hype": 0.604,
+    "fair_price_cr": 1.38,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Ajay Yadav": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Gideon Peters": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Harsh Tanna": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Irfan Umair": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Sayed Irfan Aftab": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Sunil Kumar": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Divyansh Joshi": {
+    "hype": 0.604,
+    "fair_price_cr": 1.38,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Kartik Siddhu": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "R Rajkumar": {
+    "hype": 0.507,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Rajandeep Singh": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Sammar Gajjar": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Shubhang Hegde": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Vanshaj Sharma": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Yash Dabas": {
+    "hype": 0.644,
+    "fair_price_cr": 1.53,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Amshi de Silva": {
+    "hype": 0.648,
+    "fair_price_cr": 2.08,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.16
+  },
+  "Aryan Pandey": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Ashwanth Valthapa": {
+    "hype": 0.604,
+    "fair_price_cr": 1.38,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Harsh Tyagi": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Luckyraj Vaghela": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Mopada Ravikiran": {
+    "hype": 0.626,
+    "fair_price_cr": 1.46,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Rohit Kumar": {
+    "hype": 0.604,
+    "fair_price_cr": 1.38,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Yash Rathod": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Ankit Dabas": {
+    "hype": 0.507,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Irfan ul-Haq": {
+    "hype": 0.524,
+    "fair_price_cr": 1.14,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Jitender Pal": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Jonty Sidhu": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Pavan Shankar": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Rohan Rana": {
+    "hype": 0.604,
+    "fair_price_cr": 1.38,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Siddhant Bansal": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  },
+  "Sumit Sharma": {
+    "hype": 0.564,
+    "fair_price_cr": 1.24,
+    "buzz_modifier": 0.0,
+    "availability": 1.0,
+    "variance_sigma": 0.28
+  }
+}

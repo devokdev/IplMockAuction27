@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
-import { Trophy, RotateCcw } from 'lucide-react';
+import { Trophy, RotateCcw, Play, Download } from 'lucide-react';
 import type { PoolPlayer, RulesConfig, TeamState } from '../types';
 import { auditTeamSquad } from '../engine/aiEngine';
 import { TeamSquadModal } from './TeamSquadModal';
+import { simulateSeason, type SeasonResult } from '../engine/seasonSim';
 
 interface PostAuctionReportProps {
   teams: TeamState[];
@@ -19,6 +20,7 @@ export const PostAuctionReport: React.FC<PostAuctionReportProps> = ({
 }) => {
   const [inspectTeamCode, setInspectTeamCode] = useState<string | null>(null);
   const [showAllBuys, setShowAllBuys] = useState(true);
+  const [seasonResult, setSeasonResult] = useState<SeasonResult | null>(null);
   const soldPlayers = pool
     .filter((p) => p.isSold && p.soldPriceCr)
     .sort((a, b) => (b.soldPriceCr || 0) - (a.soldPriceCr || 0));
@@ -50,13 +52,76 @@ export const PostAuctionReport: React.FC<PostAuctionReportProps> = ({
               <Trophy className="w-7 h-7 text-amber-400" /> Auction Summary
             </h1>
           </div>
-          <button
-            onClick={onRestart}
-            className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm cursor-pointer"
-          >
-            <RotateCcw className="w-4 h-4" /> New Auction
-          </button>
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              onClick={() => setSeasonResult(simulateSeason(teams))}
+              className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm cursor-pointer"
+            >
+              <Play className="w-4 h-4 fill-current" /> Simulate IPL 2027 Season
+            </button>
+            <button
+              onClick={() => {
+                const blob = new Blob([JSON.stringify(teams, null, 2)], { type: 'application/json' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'ipl_2027_final_squads.json';
+                a.click();
+                URL.revokeObjectURL(url);
+              }}
+              className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-sm cursor-pointer"
+            >
+              <Download className="w-4 h-4" /> Export Squads
+            </button>
+            <button
+              onClick={onRestart}
+              className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm cursor-pointer"
+            >
+              <RotateCcw className="w-4 h-4" /> New Auction
+            </button>
+          </div>
         </div>
+
+        {seasonResult && (
+          <div className="p-5 rounded-2xl bg-slate-900/90 border border-emerald-500/40 space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="font-extrabold text-lg text-emerald-400">
+                IPL 2027 Season Simulation — Champion: {seasonResult.champion.name}
+              </h2>
+              <span className="text-xs text-slate-400">
+                Runner-Up: {seasonResult.runnerUp.name}
+              </span>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-xs text-left">
+                <thead className="text-slate-400 border-b border-slate-800">
+                  <tr>
+                    <th className="py-2">#</th>
+                    <th className="py-2">Team</th>
+                    <th className="py-2">P</th>
+                    <th className="py-2">W</th>
+                    <th className="py-2">L</th>
+                    <th className="py-2">NRR</th>
+                    <th className="py-2">Pts</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {seasonResult.standings.map((r, i) => (
+                    <tr key={r.code} className="border-b border-slate-800/50">
+                      <td className="py-1.5 font-bold text-slate-400">{i + 1}</td>
+                      <td className="py-1.5 font-bold text-white">{r.code}</td>
+                      <td className="py-1.5">{r.played}</td>
+                      <td className="py-1.5 text-emerald-400">{r.won}</td>
+                      <td className="py-1.5 text-rose-400">{r.lost}</td>
+                      <td className="py-1.5">{r.nrr >= 0 ? `+${r.nrr}` : r.nrr}</td>
+                      <td className="py-1.5 font-black text-amber-400">{r.points}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        )}
 
         {topBuy && (
           <div className="p-4 rounded-xl bg-gradient-to-r from-amber-500/15 to-orange-500/10 border border-amber-500/30 flex items-center justify-between">

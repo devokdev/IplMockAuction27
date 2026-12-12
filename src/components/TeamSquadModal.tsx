@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, Users, GripVertical, Sparkles, Trash2 } from 'lucide-react';
+import { X, Users, GripVertical, Sparkles, Trash2, Download } from 'lucide-react';
 import type { RetainedPlayer, TeamState } from '../types';
 
 interface TeamSquadModalProps {
@@ -162,15 +162,40 @@ export const TeamSquadModal: React.FC<TeamSquadModalProps> = ({ team, onClose })
               <div className="text-xs font-extrabold uppercase tracking-wider text-white flex items-center gap-1.5">
                 <Sparkles className="w-3.5 h-3.5 text-amber-400" /> Probable XI + Impact
               </div>
-              <span
-                className={`text-[11px] font-bold px-2 py-0.5 rounded-full ${
-                  xiOverseas > 4
-                    ? 'bg-rose-500/20 text-rose-300'
-                    : 'bg-emerald-500/20 text-emerald-300'
-                }`}
-              >
-                XI OS: {xiOverseas}/4
-              </span>
+              <div className="flex items-center gap-1.5">
+                <button
+                  onClick={() => {
+                    const rows = [
+                      'Slot,Player,Role,Overseas,Price_Cr',
+                      ...xiSlots.map((p, i) =>
+                        p
+                          ? `${i === 11 ? 'IMPACT' : i + 1},"${p.name}",${p.role || 'Retained'},${p.overseas},${p.price_cr}`
+                          : `${i === 11 ? 'IMPACT' : i + 1},EMPTY,,,`
+                      ),
+                    ].join('\n');
+                    const blob = new Blob([rows], { type: 'text/csv' });
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = `${team.code}_probable_xi.csv`;
+                    a.click();
+                    URL.revokeObjectURL(url);
+                  }}
+                  className="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-[10px] font-bold text-slate-200 flex items-center gap-1 cursor-pointer"
+                  title="Export Probable XI as CSV"
+                >
+                  <Download className="w-3 h-3" /> CSV
+                </button>
+                <span
+                  className={`text-[11px] font-bold px-2 py-0.5 rounded-full ${
+                    xiOverseas > 4
+                      ? 'bg-rose-500/20 text-rose-300'
+                      : 'bg-emerald-500/20 text-emerald-300'
+                  }`}
+                >
+                  XI OS: {xiOverseas}/4
+                </span>
+              </div>
             </div>
 
             <div className="flex-1 overflow-y-auto space-y-1.5 pr-1">

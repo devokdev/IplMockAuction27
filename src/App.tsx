@@ -68,6 +68,7 @@ export function App() {
   const [showDebug, setShowDebug] = useState(false);
   const [inspectTeamCode, setInspectTeamCode] = useState<string | null>(null);
   const [isUnsoldRound, setIsUnsoldRound] = useState(false);
+  const [roomCode] = useState(() => Math.random().toString(36).substring(2, 7).toUpperCase());
   const [muted, setMuted] = useState(false);
   const [volume, setVolume] = useState(0.5);
   const bidLockRef = useRef(false);
@@ -470,9 +471,9 @@ export function App() {
   const playerQuality = currentPlayer ? estimatePlayerQuality(currentPlayer) : 0;
 
   return (
-    <div className="h-screen overflow-hidden flex flex-col bg-[#050811] bg-[radial-gradient(ellipse_at_top,_rgba(245,158,11,0.08),_transparent_50%)] text-slate-100">
-      {/* TOP BAR (56px fixed) */}
-      <header className="h-14 shrink-0 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-xl px-4 flex items-center justify-between gap-3">
+    <div className="min-h-screen lg:h-screen lg:overflow-hidden flex flex-col bg-[#050811] bg-[radial-gradient(ellipse_at_top,_rgba(245,158,11,0.08),_transparent_50%)] text-slate-100">
+      {/* TOP BAR (56px fixed on desktop, wraps cleanly on mobile) */}
+      <header className="min-h-14 lg:h-14 shrink-0 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-xl px-3 md:px-4 py-2 lg:py-0 flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-3">
           <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-rose-500/15 border border-rose-500/30 text-rose-400 text-xs font-black tracking-wider">
             <span className="w-2 h-2 rounded-full bg-rose-500 animate-pulse" />
@@ -480,6 +481,9 @@ export function App() {
           </div>
           <span className="px-2.5 py-1 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-bold">
             {isUnsoldRound ? 'UNSOLD ROUND' : `SET ${currentPlayer?.set}`}
+          </span>
+          <span className="px-2 py-0.5 rounded bg-sky-500/15 border border-sky-500/30 text-sky-300 text-[11px] font-bold hidden md:inline">
+            ROOM {roomCode}
           </span>
           <span className="text-xs font-semibold text-slate-400 hidden sm:inline">
             Player {currentIndex + 1} / {pool.length}
@@ -587,10 +591,10 @@ export function App() {
         </div>
       </header>
 
-      {/* MAIN WORKSPACE (12-col locked 100vh) */}
-      <div className="flex-1 grid grid-cols-12 gap-4 p-4 overflow-hidden min-h-0">
+      {/* MAIN WORKSPACE (responsive 1-col on mobile, 12-col locked 100vh on desktop) */}
+      <div className="flex-1 grid grid-cols-1 lg:grid-cols-12 gap-3 md:gap-4 p-3 md:p-4 lg:overflow-hidden min-h-0">
         {/* LEFT SIDEBAR: 10 Franchises */}
-        <aside className="col-span-3 flex flex-col gap-1.5 overflow-y-auto pr-1 min-h-0">
+        <aside className="lg:col-span-3 grid grid-cols-2 lg:flex lg:flex-col gap-1.5 lg:overflow-y-auto lg:pr-1 min-h-0 order-2 lg:order-1">
           {teams.map((t) => {
             const pct = Math.min(100, (t.remaining_purse_cr / 50) * 100);
             const isHuman = humanCodes.has(t.code);
@@ -650,7 +654,7 @@ export function App() {
         </aside>
 
         {/* CENTER STAGE: Hero Card + Podium + Human Dock */}
-        <main className="col-span-6 flex flex-col justify-between gap-3 min-h-0">
+        <main className="lg:col-span-6 flex flex-col justify-between gap-3 min-h-0 order-1 lg:order-2">
           {currentPlayer && (
             <AnimatePresence mode="wait">
               <motion.div
@@ -897,7 +901,7 @@ export function App() {
         </main>
 
         {/* RIGHT PANEL: Live Log / Upcoming / Watchlist */}
-        <aside className="col-span-3 flex flex-col gap-2 overflow-hidden min-h-0">
+        <aside className="lg:col-span-3 flex flex-col gap-2 lg:overflow-hidden min-h-0 order-3">
           <div className="flex bg-slate-900 border border-slate-800 rounded-xl p-1 shrink-0">
             {(['log', 'upcoming', 'watchlist'] as const).map((tab) => (
               <button
